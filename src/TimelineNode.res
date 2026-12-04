@@ -13,6 +13,8 @@ type props = {
   avatarProps?: AvatarV2Types.avatarV2AvatarPropsConfig,
   time?: string,
   status?: TimelineTypes.timelineNodeStatus,
+  isSelectable?: bool,
+  isSelected?: bool,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 

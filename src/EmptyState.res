@@ -61,6 +61,7 @@ type props = {
   flexBasis?: string,
   flexGrow?: string,
   flexWrap?: string,
+  gridTemplateRows?: string,
   justifySelf?: string,
   minHeight?: string,
   outlineColor?: string,

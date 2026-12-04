@@ -223,6 +223,7 @@
     "SidebarV2Header.res",
     "SidebarV2Panel.res",
     "SidebarV2Types.res",
+    "SidebarV3.res",
     "SingleDatePicker.res",
     "SingleDatePickerTypes.res",
     "SingleSelect.res",
@@ -14476,6 +14477,15 @@
       "aliases": [
         "__typeV1g3k0"
       ],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:__type.border|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:nested/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:border/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1c78s",
+      "aliases": [
+        "__typeV1g3k0"
+      ],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:__type.connector|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:nested/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:connector/PropertySignature.type": {
@@ -14483,9 +14493,26 @@
       "module": "HighchartsSharedSharedTypes",
       "name": "__typeV1cbrj",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:__type.connector|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:nested/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:connector/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1cbrj",
+      "aliases": [
+        "__typeAaj66"
+      ],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header.chevron|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:chevron/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1agq4",
+      "aliases": [],
+      "signature": "1agq4",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header.chevron|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:chevron/PropertySignature.type": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "__typeV1agq4",
@@ -14498,6 +14525,13 @@
       "module": "HighchartsSharedSharedTypes",
       "name": "__typeQb0or2",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header.label|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:label/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeQb0or2",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header.padding|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[0]/PropertySignature:padding/PropertySignature.type": {
@@ -14506,9 +14540,27 @@
       "name": "__typeV1okzr2",
       "aliases": [],
       "signature": "1okzr",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header.padding|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[0]/PropertySignature:padding/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1okzr2",
+      "aliases": [],
+      "signature": "1okzr",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:header/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryDirectoryTokenTypeSectionHeaderConfig",
+      "aliases": [],
+      "formerModules": [
+        "DirectoryTypes"
+      ],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.header|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "directoryDirectoryTokenTypeSectionHeaderConfig",
@@ -14525,6 +14577,16 @@
       "aliases": [
         "__typeUgntd"
       ],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.itemList.nested|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:nested/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeQic2i",
+      "aliases": [
+        "__typeK7ay2",
+        "__typeUgntd"
+      ],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.itemList|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type": {
@@ -14535,6 +14597,23 @@
       "formerModules": [
         "DirectoryTypes"
       ],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.itemList|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryDirectoryTokenTypeSectionItemListConfig",
+      "aliases": [],
+      "formerModules": [
+        "DirectoryTypes"
+      ],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section.separator|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:separator/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryDirectoryTokenTypeSectionSeparatorConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:DirectoryTokenType.section|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type": {
@@ -14553,6 +14632,14 @@
       "name": "__typeV1agq4",
       "aliases": [],
       "signature": "1agq4",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.chevron|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[10]/PropertySignature:chevron/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1agq4",
+      "aliases": [],
+      "signature": "1agq4",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.icon|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[9]/PropertySignature:icon/PropertySignature.type": {
@@ -14560,9 +14647,23 @@
       "module": "HighchartsSharedSharedTypes",
       "name": "directoryUseThemeItemIconConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.icon|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[9]/PropertySignature:icon/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryUseThemeItemIconConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.iconOnlyPadding|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:iconOnlyPadding/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryUseThemeItemIconOnlyPaddingConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.iconOnlyPadding|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:iconOnlyPadding/PropertySignature.type": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "directoryUseThemeItemIconOnlyPaddingConfig",
@@ -14575,12 +14676,55 @@
       "name": "__typeV1okzr2",
       "aliases": [],
       "signature": "1okzr",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item.padding|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[0]/PropertySignature:padding/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "__typeV1okzr2",
+      "aliases": [],
+      "signature": "1okzr",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "directoryUseThemeItemConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/directory.tokens.types.d.ts|path:useTheme.item|decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryUseThemeItemConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/NavItem.d.ts|named:DirectoryDisclosureMotion": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryDisclosureMotion",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/types.d.ts|named:DirectoryAppearance": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryAppearance",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/types.d.ts|named:DirectoryColorMode": {
+      "kind": "enum",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryColorMode",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/types.d.ts|named:DirectoryConnectorMode": {
+      "kind": "enum",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryConnectorMode",
       "aliases": [],
       "active": true
     },
@@ -14602,6 +14746,13 @@
       "formerModules": [
         "DirectoryTypes"
       ],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/types.d.ts|named:DirectoryMotion": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "directoryMotion",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Directory/types.d.ts|named:DirectoryVirtualizationConfig": {
@@ -23781,9 +23932,31 @@
         "SidebarV2Types"
       ],
       "signature": "189rj",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV2/SidebarV2Panel.d.ts|path:SidebarV2Panel.merchantInfo.items|decl:TypeAliasDeclaration:SidebarV2PanelProps/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:merchantInfo/PropertySignature.type/TypeLiteral.members[0]/PropertySignature:items/PropertySignature.type/TypeReference.typeArguments[0]": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV2MerchantInfoItemsConfig",
+      "aliases": [],
+      "formerModules": [
+        "SidebarV2Types"
+      ],
+      "signature": "189rj",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV2/SidebarV2Panel.d.ts|path:SidebarV2Panel.merchantInfo|decl:TypeAliasDeclaration:SidebarV2PanelProps/TypeAliasDeclaration.type/TypeLiteral.members[1]/PropertySignature:merchantInfo/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV2MerchantInfoConfig",
+      "aliases": [],
+      "formerModules": [
+        "SidebarV2Types"
+      ],
+      "signature": "zqhjx",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV2/SidebarV2Panel.d.ts|path:SidebarV2Panel.merchantInfo|decl:TypeAliasDeclaration:SidebarV2PanelProps/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:merchantInfo/PropertySignature.type": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "sidebarV2MerchantInfoConfig",
@@ -23812,6 +23985,172 @@
       "formerModules": [
         "SidebarV2Types"
       ],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|named:ResponsiveSidebarV3Tokens": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "responsiveSidebarV3Tokens",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|named:SidebarV3TokensType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3TokensType",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.container.hoverPreview|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[0]/PropertySignature:container/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:hoverPreview/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeContainerHoverPreviewConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.container.maxWidth|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[0]/PropertySignature:container/PropertySignature.type/TypeLiteral.members[4]/PropertySignature:maxWidth/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeContainerMaxWidthConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.container|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[0]/PropertySignature:container/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeContainerConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.directory|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:directory/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeDirectoryConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.footer|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:footer/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeFooterConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.frame|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[7]/PropertySignature:frame/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeFrameConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.header.toggleButton|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[10]/PropertySignature:toggleButton/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeHeaderToggleButtonConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.header|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeHeaderConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.leftPanel.item|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[1]/PropertySignature:leftPanel/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeLeftPanelItemConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.leftPanel|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[1]/PropertySignature:leftPanel/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeLeftPanelConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.navigation|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[9]/PropertySignature:navigation/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeNavigationConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.primarySidebar|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:primarySidebar/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypePrimarySidebarConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.search|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[8]/PropertySignature:search/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeSearchConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.secondarySidebar.item|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:secondarySidebar/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeSecondarySidebarItemConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:SidebarV3TokensType.secondarySidebar|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:secondarySidebar/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SidebarV3TokensTypeSecondarySidebarConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:useTheme.backgroundColor|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[1]/PropertySignature:leftPanel/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:backgroundColor/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3UseThemeBorderConfig",
+      "aliases": [],
+      "signature": "y84mz",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:useTheme.backgroundColor|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[2]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[10]/PropertySignature:toggleButton/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:backgroundColor/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3UseThemeBorderConfig",
+      "aliases": [],
+      "signature": "y84mz",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:useTheme.backgroundColor|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:secondarySidebar/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[4]/PropertySignature:backgroundColor/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3UseThemeBorderConfig",
+      "aliases": [],
+      "signature": "y84mz",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:useTheme.border|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[1]/PropertySignature:leftPanel/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:border/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3UseThemeBorderConfig",
+      "aliases": [],
+      "signature": "y84mz",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/sidebarV3.tokens.types.d.ts|path:useTheme.border|decl:TypeAliasDeclaration:SidebarV3TokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:secondarySidebar/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:border/PropertySignature.type": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3UseThemeBorderConfig",
+      "aliases": [],
+      "signature": "y84mz",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SidebarV3/types.d.ts|named:SidebarV3SearchProps": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "sidebarV3SearchProps",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/SingleDatePicker/singleDatePicker.types.d.ts|named:SingleDatePickerProps": {
@@ -27466,6 +27805,13 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeHeaderRowConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.row|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[0]/PropertySignature:row/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeHeaderRowConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.section|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:section/PropertySignature.type": {
@@ -27473,9 +27819,24 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeHeaderSectionConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.section|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:section/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeHeaderSectionConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.timestamp|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:timestamp/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeHeaderTimestampConfig",
+      "aliases": [],
+      "signature": "1ysjj",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.timestamp|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:timestamp/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeHeaderTimestampConfig",
@@ -27489,9 +27850,24 @@
       "name": "timelineTimelineTokensTypeLabelTextConfig",
       "aliases": [],
       "signature": "ux2o0",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header.title|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:header/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:title/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeLabelTextConfig",
+      "aliases": [],
+      "signature": "ux2o0",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:header/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeHeaderConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.header|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:header/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeHeaderConfig",
@@ -27510,9 +27886,23 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeLabelCircleConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label.circle|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:label/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:circle/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeLabelCircleConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label.mask|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:label/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:mask/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeLabelMaskConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label.mask|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:label/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:mask/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeLabelMaskConfig",
@@ -27525,9 +27915,24 @@
       "name": "timelineTimelineTokensTypeLabelTextConfig",
       "aliases": [],
       "signature": "ux2o0",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label.text|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:label/PropertySignature.type/TypeLiteral.members[4]/PropertySignature:text/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeLabelTextConfig",
+      "aliases": [],
+      "signature": "ux2o0",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:label/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeLabelConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.label|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[4]/PropertySignature:label/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeLabelConfig",
@@ -27539,9 +27944,54 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeShowMoreConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.showMore|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[7]/PropertySignature:showMore/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeShowMoreConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.states.focusVisible|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:states/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:focusVisible/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeStatesHoverConfig",
+      "aliases": [],
+      "signature": "139hr",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.states.hover|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:states/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:hover/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeStatesHoverConfig",
+      "aliases": [],
+      "signature": "139hr",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.states.selected|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:states/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:selected/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeStatesHoverConfig",
+      "aliases": [],
+      "signature": "139hr",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.states|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:states/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeStatesConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.avatar|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[12]/PropertySignature:avatar/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionAvatarConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.avatar|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[14]/PropertySignature:avatar/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionAvatarConfig",
@@ -27553,9 +28003,24 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionConnectorConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.connector|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[13]/PropertySignature:connector/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionConnectorConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.datetime|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[10]/PropertySignature:datetime/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeHeaderTimestampConfig",
+      "aliases": [],
+      "signature": "1ysjj",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.datetime|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[12]/PropertySignature:datetime/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeHeaderTimestampConfig",
@@ -27569,9 +28034,24 @@
       "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
       "aliases": [],
       "signature": "17xsx",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.datetimeGroup|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[9]/PropertySignature:datetimeGroup/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
+      "aliases": [],
+      "signature": "17xsx",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.description|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[9]/PropertySignature:description/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionDescriptionConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.description|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[11]/PropertySignature:description/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionDescriptionConfig",
@@ -27584,9 +28064,24 @@
       "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
       "aliases": [],
       "signature": "17xsx",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.headerRow|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[7]/PropertySignature:headerRow/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
+      "aliases": [],
+      "signature": "17xsx",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.rootIndicator|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[4]/PropertySignature:rootIndicator/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionRootIndicatorConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.rootIndicator|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[6]/PropertySignature:rootIndicator/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionRootIndicatorConfig",
@@ -27598,6 +28093,13 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionSeparatorConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.separator|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[17]/PropertySignature:separator/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionSeparatorConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.time|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[14]/PropertySignature:time/PropertySignature.type": {
@@ -27605,9 +28107,23 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionTimeConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.time|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[16]/PropertySignature:time/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionTimeConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.title|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:title/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionTitleConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.title|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[10]/PropertySignature:title/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionTitleConfig",
@@ -27620,6 +28136,14 @@
       "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
       "aliases": [],
       "signature": "17xsx",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.titleRow|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:titleRow/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionHeaderRowConfig",
+      "aliases": [],
+      "signature": "17xsx",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.user|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[13]/PropertySignature:user/PropertySignature.type": {
@@ -27627,9 +28151,23 @@
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionUserConfig",
       "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection.user|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type/TypeLiteral.members[15]/PropertySignature:user/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionUserConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[5]/PropertySignature:subsection/PropertySignature.type": {
+      "kind": "record",
+      "module": "TimelineTypes",
+      "name": "timelineTimelineTokensTypeSubsectionConfig",
+      "aliases": [],
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/components/Timeline/timeline.tokens.types.d.ts|path:TimelineTokensType.subsection|decl:TypeAliasDeclaration:TimelineTokensType/TypeAliasDeclaration.type/TypeLiteral.members[6]/PropertySignature:subsection/PropertySignature.type": {
       "kind": "record",
       "module": "TimelineTypes",
       "name": "timelineTimelineTokensTypeSubsectionConfig",
@@ -35131,6 +35669,13 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.DIRECTORY.sm.section.separator|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensDIRECTORYSmSectionSeparatorConfig",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.DIRECTORY.sm.section|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42870,6 +43415,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "caq9g",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.container.maxWidth|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42891,6 +43437,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "62g61",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.directory|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42901,6 +43448,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "1i6rq",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.footer|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42911,6 +43459,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "2jfsq",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.header.toggleButton.backgroundColor|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42934,6 +43483,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "mo7j0",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.header|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42944,6 +43494,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "1778z",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.leftPanel.item.backgroundColor|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -42991,6 +43542,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "1evob",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.primarySidebar|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -43038,6 +43590,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "12b4k",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm.secondarySidebar|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -43048,6 +43601,7 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "signature": "1iaok",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV2.sm|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -43068,6 +43622,238 @@
       "formerModules": [
         "ContextSharedTypes"
       ],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.container.hoverPreview|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmContainerHoverPreviewConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "caq9g",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.container.maxWidth|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARSmMaxWidthConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "xp5v6",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.container|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmContainerConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "62g61",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.directory|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmDirectoryConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1i6rq",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.footer|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmFooterConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "2jfsq",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.frame|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV3SmFrameConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.header.toggleButton.backgroundColor|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensBREADCRUMBSmItemTextColorConfig",
+      "aliases": [
+        "contextComponentTokensSIDEBARSmLeftPanelItemBorderConfig"
+      ],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1euid",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.header.toggleButton|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmHeaderToggleButtonConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "mo7j0",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.header|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmHeaderConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1778z",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.leftPanel.item.backgroundColor|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensBREADCRUMBSmItemTextColorConfig",
+      "aliases": [
+        "contextComponentTokensSIDEBARSmLeftPanelItemBorderConfig"
+      ],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1euid",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.leftPanel.item.border|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensBREADCRUMBSmItemTextColorConfig",
+      "aliases": [
+        "contextComponentTokensSIDEBARSmLeftPanelItemBorderConfig"
+      ],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1euid",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.leftPanel.item|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARSmLeftPanelItemConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "d3yl7",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.leftPanel|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmLeftPanelConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1evob",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.navigation|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV3SmNavigationConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.primarySidebar|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensMENUV2SmSearchIconConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1if37",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.search|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV3SmSearchConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.secondarySidebar.item.backgroundColor|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensBREADCRUMBSmItemTextColorConfig",
+      "aliases": [
+        "contextComponentTokensSIDEBARSmLeftPanelItemBorderConfig"
+      ],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1euid",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.secondarySidebar.item.border|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensBREADCRUMBSmItemTextColorConfig",
+      "aliases": [
+        "contextComponentTokensSIDEBARSmLeftPanelItemBorderConfig"
+      ],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1euid",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.secondarySidebar.item|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmSecondarySidebarItemConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "12b4k",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm.secondarySidebar|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV2SmSecondarySidebarConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1iaok",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3.sm|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV3SmConfig",
+      "aliases": [],
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SIDEBARV3|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensSIDEBARV3Config",
+      "aliases": [],
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.SINGLE_SELECT_V2.sm.errorMessage|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
@@ -50081,6 +50867,46 @@
       ],
       "active": true
     },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.TIMELINE.sm.states.focusVisible|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensMODALSmOverlayConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1gkbx",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.TIMELINE.sm.states.hover|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensMODALSmOverlayConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1gkbx",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.TIMELINE.sm.states.selected|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensMODALSmOverlayConfig",
+      "aliases": [],
+      "formerModules": [
+        "ContextSharedTypes"
+      ],
+      "signature": "1gkbx",
+      "active": true
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.TIMELINE.sm.states|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextComponentTokensTIMELINESmStatesConfig",
+      "aliases": [],
+      "active": true
+    },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:ThemeProvider.componentTokens.TIMELINE.sm.statusColors|decl:TypeAliasDeclaration:DeepPartial/TypeAliasDeclaration.type/ConditionalType.falseType/ConditionalType.trueType": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
@@ -52304,9 +53130,25 @@
       "name": "contextUseThemeItemBackgroundColorConfig",
       "aliases": [],
       "signature": "8yoiq",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:useTheme.item.backgroundColor|slot:contextUseThemeItemBackgroundColorConfig|composition:decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[7]/PropertySignature:backgroundColor/PropertySignature.type/IntersectionType.types[0]&decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[7]/PropertySignature:backgroundColor/PropertySignature.type/IntersectionType.types[1]": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextUseThemeItemBackgroundColorConfig",
+      "aliases": [],
+      "signature": "8yoiq",
       "active": true
     },
     "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:useTheme.item.color|slot:contextUseThemeItemColorConfig|composition:decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:color/PropertySignature.type/IntersectionType.types[0]&decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[2]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:color/PropertySignature.type/IntersectionType.types[1]": {
+      "kind": "record",
+      "module": "HighchartsSharedSharedTypes",
+      "name": "contextUseThemeItemBackgroundColorConfig",
+      "aliases": [],
+      "signature": "8yoiq",
+      "active": false
+    },
+    "scope:@juspay/blend-design-system|@juspay/blend-design-system/dist/context/ThemeContext.d.ts|path:useTheme.item.color|slot:contextUseThemeItemColorConfig|composition:decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:color/PropertySignature.type/IntersectionType.types[0]&decl:TypeAliasDeclaration:DirectoryTokenType/TypeAliasDeclaration.type/TypeLiteral.members[3]/PropertySignature:section/PropertySignature.type/TypeLiteral.members[3]/PropertySignature:itemList/PropertySignature.type/TypeLiteral.members[1]/PropertySignature:item/PropertySignature.type/TypeLiteral.members[8]/PropertySignature:color/PropertySignature.type/IntersectionType.types[1]": {
       "kind": "record",
       "module": "HighchartsSharedSharedTypes",
       "name": "contextUseThemeItemBackgroundColorConfig",

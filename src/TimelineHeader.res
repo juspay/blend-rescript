@@ -6,6 +6,8 @@ type props = {
   timestamp?: string,
   leftSlot?: React.element,
   rightSlot?: React.element,
+  isSelectable?: bool,
+  isSelected?: bool,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 

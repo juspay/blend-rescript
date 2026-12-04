@@ -806,6 +806,12 @@ external getSidebarV2MobileNavigationItems: array<
 @module("@juspay/blend-design-system")
 external useTopbarV2AutoHide: bool => bool = "useTopbarV2AutoHide"
 @module("@juspay/blend-design-system")
+external getSidebarV3Tokens: (
+  TokensTypes.foundationTokenType,
+  ~theme: string=?,
+  unit,
+) => HighchartsSharedSharedTypes.responsiveSidebarV3Tokens = "getSidebarV3Tokens"
+@module("@juspay/blend-design-system")
 external getStepperV2Tokens: (
   TokensTypes.foundationTokenType,
   ~theme: string=?,

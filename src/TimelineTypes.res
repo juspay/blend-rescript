@@ -19,6 +19,15 @@ type timelineStatusColors = {
   error: string,
   neutral: string,
 }
+type timelineTimelineTokensTypeStatesHoverConfig = {
+  backgroundColor: string,
+}
+type timelineTimelineTokensTypeStatesConfig = {
+  borderRadius: string,
+  hover: timelineTimelineTokensTypeStatesHoverConfig,
+  selected: timelineTimelineTokensTypeStatesHoverConfig,
+  focusVisible: timelineTimelineTokensTypeStatesHoverConfig,
+}
 type timelineTimelineTokensTypeLabelCircleConfig = {
   left: string,
   width: string,
@@ -44,6 +53,8 @@ type timelineTimelineTokensTypeLabelConfig = {
 }
 type timelineTimelineTokensTypeHeaderRowConfig = {
   paddingLeft: string,
+  paddingX: string,
+  paddingY: string,
   marginBottom: string,
   gap: string,
 }
@@ -109,6 +120,8 @@ type timelineTimelineTokensTypeSubsectionSeparatorConfig = {
 }
 type timelineTimelineTokensTypeSubsectionConfig = {
   paddingLeft: string,
+  paddingX: string,
+  paddingY: string,
   marginTop: string,
   marginBottom: string,
   marginLeft: string,
@@ -133,6 +146,7 @@ type timelineTokensType = {
   track: timelineTimelineTokensTypeTrackConfig,
   indicator: timelineTimelineTokensTypeIndicatorConfig,
   statusColors: timelineStatusColors,
+  states: timelineTimelineTokensTypeStatesConfig,
   label: timelineTimelineTokensTypeLabelConfig,
   header: timelineTimelineTokensTypeHeaderConfig,
   subsection: timelineTimelineTokensTypeSubsectionConfig,
