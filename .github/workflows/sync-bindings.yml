@@ -40,10 +40,12 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v7
-
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # create-pull-request authenticates with its own `token` input; nothing else here pushes.
+          persist-credentials: false
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: 20
           cache: npm
@@ -54,14 +56,20 @@ jobs:
       # Determine the release channel:
       #  - scheduled 03:00 UTC cron -> stable; scheduled 15:00 UTC cron -> beta
       #  - manual run -> beta when allow_prerelease=true, else stable
+      # Event fields, inputs and step outputs reach the scripts through env, never `${{ }}`-expanded into
+      # them (template injection: expansion pastes text into the shell before it runs).
       - name: Determine channel
         id: chan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          ALLOW_PRERELEASE: ${{ inputs.allow_prerelease }}
         run: |
           MODE=stable
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            [ "${{ github.event.schedule }}" = "0 15 * * *" ] && MODE=beta
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            [ "$EVENT_SCHEDULE" = "0 15 * * *" ] && MODE=beta
           else
-            [ "${{ inputs.allow_prerelease }}" = "true" ] && MODE=beta
+            [ "$ALLOW_PRERELEASE" = "true" ] && MODE=beta
           fi
           echo "mode=$MODE" >> $GITHUB_OUTPUT
           echo "channel = $MODE"
@@ -73,8 +81,10 @@ jobs:
       - name: Check for a newer blend (scheduled runs)
         id: poll
         if: github.event_name == 'schedule'
+        env:
+          MODE: ${{ steps.chan.outputs.mode }}
         run: |
-          if [ "${{ steps.chan.outputs.mode }}" = "beta" ]; then
+          if [ "$MODE" = "beta" ]; then
             # Last BETA we published vs blend's current beta dist-tag.
             CURRENT=$(npm view @juspay/rescript-blend dist-tags.beta 2>/dev/null || echo 0)
             LATEST=$(npm view @juspay/blend-design-system dist-tags.beta 2>/dev/null || echo 0)
@@ -84,12 +94,12 @@ jobs:
             CURRENT=$(npm view @juspay/rescript-blend version 2>/dev/null || echo 0)
             LATEST=$(npm view @juspay/blend-design-system version)   # dist-tag 'latest' is stable-only
           fi
-          echo "mode=${{ steps.chan.outputs.mode }}  current=$CURRENT  latest=$LATEST"
+          echo "mode=$MODE  current=$CURRENT  latest=$LATEST"
           if [ -z "$LATEST" ] || [ "$LATEST" = "0" ]; then
-            echo "No ${{ steps.chan.outputs.mode }} version available upstream. Nothing to sync."
+            echo "No $MODE version available upstream. Nothing to sync."
             echo "proceed=false" >> $GITHUB_OUTPUT
           elif [ "$CURRENT" = "$LATEST" ]; then
-            echo "Already on the latest ${{ steps.chan.outputs.mode }} blend ($CURRENT). Nothing to sync."
+            echo "Already on the latest $MODE blend ($CURRENT). Nothing to sync."
             echo "proceed=false" >> $GITHUB_OUTPUT
           else
             echo "proceed=true" >> $GITHUB_OUTPUT
@@ -101,16 +111,24 @@ jobs:
       - name: Resolve target spec
         id: target
         if: github.event_name != 'schedule' || steps.poll.outputs.proceed == 'true'
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          POLL_SPEC: ${{ steps.poll.outputs.spec }}
+          INPUT_SPEC: ${{ inputs.blend_version }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            echo "spec=${{ steps.poll.outputs.spec }}" >> $GITHUB_OUTPUT
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            echo "spec=$POLL_SPEC" >> $GITHUB_OUTPUT
           else
-            echo "spec=${{ inputs.blend_version }}" >> $GITHUB_OUTPUT
+            echo "spec=$INPUT_SPEC" >> $GITHUB_OUTPUT
           fi
 
       - name: Install target blend version
         if: steps.target.outputs.spec != ''
-        run: npm install --no-save "@juspay/blend-design-system@${{ steps.target.outputs.spec }}"
+        env:
+          SPEC: ${{ steps.target.outputs.spec }}
+        # Installing the upstream package under test is the point of this job (zizmor adhoc-packages is
+        # expected here). --ignore-scripts: only its .d.ts/.js files are read, so no install script runs.
+        run: npm install --no-save --ignore-scripts "@juspay/blend-design-system@$SPEC"  # zizmor: ignore[adhoc-packages]
 
       - name: Resolve installed blend version
         id: blend
@@ -122,10 +140,12 @@ jobs:
 
       - name: Refuse prerelease versions (unless beta channel)
         if: steps.target.outputs.spec != ''
+        env:
+          V: ${{ steps.blend.outputs.version }}
+          MODE: ${{ steps.chan.outputs.mode }}
         run: |
-          V="${{ steps.blend.outputs.version }}"
           if [[ "$V" =~ -(beta|alpha|rc) ]]; then
-            if [[ "${{ steps.chan.outputs.mode }}" != "beta" ]]; then
+            if [[ "$MODE" != "beta" ]]; then
               echo "Refusing to sync prerelease version $V on the stable channel."
               echo "The stable path only accepts stable releases."
               echo "Betas are handled by the beta channel (the 15:00 UTC cron, or a manual run with allow_prerelease=true);"
@@ -145,7 +165,9 @@ jobs:
       # decoupled (see "Check for a newer stable blend"), so a beta pin no longer churns.
       - name: Regenerate all bindings + pin blend (deterministic)
         if: steps.target.outputs.spec != ''
-        run: npm run generate -- --blend "${{ steps.blend.outputs.version }}" --set-version
+        env:
+          BLEND_VERSION: ${{ steps.blend.outputs.version }}
+        run: npm run generate -- --blend "$BLEND_VERSION" --set-version
 
       - name: Build to confirm green
         if: steps.target.outputs.spec != ''
@@ -153,7 +175,7 @@ jobs:
 
       - name: Open PR with regenerated bindings
         if: steps.target.outputs.spec != ''
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: sync/blend-${{ steps.blend.outputs.version }}

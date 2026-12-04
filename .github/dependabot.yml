@@ -6,6 +6,10 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    # Wait a week after a release before proposing it, so a hijacked or yanked version is
+    # usually caught upstream before it reaches us (zizmor dependabot-cooldown).
+    cooldown:
+      default-days: 7
     # Don't bump @juspay/blend-design-system — use the sync workflow instead
     ignore:
       - dependency-name: '@juspay/blend-design-system'
@@ -16,3 +20,5 @@ updates:
       interval: weekly
       day: monday
     open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
