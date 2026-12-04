@@ -1,10 +1,10 @@
-# Binding report — `@juspay/blend-design-system@0.0.39-beta.4`
+# Binding report — `@juspay/blend-design-system@0.0.39-beta.5`
 
-**235** components · ✅ **226** usable · 🔍 **9** need review · 🛑 **0** broken
+**236** components · ✅ **227** usable · 🔍 **9** need review · 🛑 **0** broken
 
-**277** function binding(s) → `BlendDesignSystemBindings.res`.
+**278** function binding(s) → `BlendDesignSystemBindings.res`.
 
-**4680** shared types deduplicated into **85** `*Types.res` modules (referenced qualified — no per-file redeclaration).
+**4714** shared types deduplicated into **85** `*Types.res` modules (referenced qualified — no per-file redeclaration).
 
 ## 🔤 Constructor name collisions
 
@@ -262,6 +262,7 @@ Standalone function exports, emitted as positional `@module external` bindings i
 - `getTopbarV2Styles`
 - `getSidebarV2MobileNavigationItems`
 - `useTopbarV2AutoHide`
+- `getSidebarV3Tokens`
 - `getStepperV2Tokens`
 - `scheduleLiveRegionAnnouncement`
 - `getStepState`
@@ -504,6 +505,7 @@ _(n loose)_ = some props widened to `string`; they still work, just loosely type
 - SidebarV2Footer
 - SidebarV2Header
 - SidebarV2Panel
+- SidebarV3
 - SingleDatePicker
 - SingleSelect
 - SingleSelectDrawer

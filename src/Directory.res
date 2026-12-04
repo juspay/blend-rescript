@@ -1,4 +1,6 @@
 type props<'a> = {
+  appearance?: HighchartsSharedSharedTypes.directoryAppearance,
+  ariaLabel?: string,
   directoryData: Nullable.t<array<HighchartsSharedSharedTypes.directoryData>>,
   idPrefix?: string,
   activeItem?: Nullable.t<string>,

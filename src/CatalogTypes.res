@@ -201,6 +201,9 @@ type catalogBLENDMESSAGESConfig = {
   @as("navigation.a11y.select-tenant-unnamed") navigation_a11y_selectTenantUnnamed: string,
   @as("navigation.a11y.main-content") navigation_a11y_mainContent: string,
   @as("navigation.a11y.navigation-menu") navigation_a11y_navigationMenu: string,
+  @as("navigation.a11y.navigation-menu-preview") navigation_a11y_navigationMenuPreview: string,
+  @as("navigation.a11y.directory-navigation-preview")
+  navigation_a11y_directoryNavigationPreview: string,
   @as("sidebar.action.collapse") sidebar_action_collapse: string,
   @as("sidebar.action.expand") sidebar_action_expand: string,
   @as("sidebar.label.collapse-shortcut") sidebar_label_collapseShortcut: string,
@@ -216,6 +219,8 @@ type catalogBLENDMESSAGESConfig = {
   @as("sidebar.a11y.more-navigation-options") sidebar_a11y_moreNavigationOptions: string,
   @as("sidebar.a11y.more-tenants") sidebar_a11y_moreTenants: string,
   @as("sidebar.placeholder.search-tenants") sidebar_placeholder_searchTenants: string,
+  @as("sidebar.placeholder.quick-search") sidebar_placeholder_quickSearch: string,
+  @as("sidebar.a11y.search-navigation") sidebar_a11y_searchNavigation: string,
   @as("topbar.a11y.go-back") topbar_a11y_goBack: string,
   @as("data-table.action.retry") dataTable_action_retry: string,
   @as("data-table.action.export") dataTable_action_export: string,

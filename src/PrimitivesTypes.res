@@ -41,6 +41,7 @@ type rec styledBlockProps = {
   gap?: string,
   rowGap?: string,
   columnGap?: string,
+  gridTemplateRows?: string,
   alignContent?: string,
   alignSelf?: string,
   justifySelf?: string,

@@ -8,6 +8,8 @@ type props = {
   rightSlot?: React.element,
   datetimeLeftSlot?: React.element,
   datetimeRightSlot?: React.element,
+  isSelectable?: bool,
+  isSelected?: bool,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 

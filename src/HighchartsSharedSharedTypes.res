@@ -463,6 +463,12 @@ type dateRangePickerDateRangePickerPopoverConfigAlign =
   | @as("center") CenterPopoverConfigAlign
   | @as("end") EndConfigAlign
   | @as("start") Start
+type directoryColorMode =
+  | @as("token") Token
+  | @as("state") State
+type directoryConnectorMode =
+  | @as("elbow") Elbow
+  | @as("straight") Straight
 type menuItemSelectionStates =
   | @as("disabled") Disabled
   | @as("active") Active
@@ -3929,6 +3935,11 @@ type contextComponentTokensSIDEBARConfig = {
   sm?: contextComponentTokensSIDEBARSmConfig,
   lg?: contextComponentTokensSIDEBARSmConfig,
 }
+type contextComponentTokensDIRECTORYSmSectionSeparatorConfig = {
+  color?: string,
+  height?: string,
+  offset?: string,
+}
 type contextComponentTokensDIRECTORYSmSectionHeaderConfig = {
   padding?: contextComponentTokensSEARCHINPUTSmInputContainerPaddingConfig,
   label?: contextComponentTokensCARDSmBodyTextContentConfig,
@@ -3967,6 +3978,7 @@ type contextComponentTokensDIRECTORYSmSectionItemListNestedBorderConfig = {
   leftOffset?: string,
 }
 type contextComponentTokensDIRECTORYSmSectionItemListNestedConnectorConfig = {
+  straightGuideOffset?: string,
   itemInset?: string,
   itemPaddingLeft?: string,
   elbowTop?: string,
@@ -3986,6 +3998,7 @@ type contextComponentTokensDIRECTORYSmSectionItemListConfig = {
 }
 type contextComponentTokensDIRECTORYSmSectionConfig = {
   gap?: string,
+  separator?: contextComponentTokensDIRECTORYSmSectionSeparatorConfig,
   header?: contextComponentTokensDIRECTORYSmSectionHeaderConfig,
   itemList?: contextComponentTokensDIRECTORYSmSectionItemListConfig,
 }
@@ -4573,6 +4586,12 @@ type contextComponentTokensTIMELINESmStatusColorsConfig = {
   error?: string,
   neutral?: string,
 }
+type contextComponentTokensTIMELINESmStatesConfig = {
+  borderRadius?: string,
+  hover?: contextComponentTokensMODALSmOverlayConfig,
+  selected?: contextComponentTokensMODALSmOverlayConfig,
+  focusVisible?: contextComponentTokensMODALSmOverlayConfig,
+}
 type contextComponentTokensTIMELINESmLabelCircleConfig = {
   left?: string,
   width?: string,
@@ -4593,6 +4612,8 @@ type contextComponentTokensTIMELINESmLabelConfig = {
 }
 type contextComponentTokensTIMELINESmHeaderRowConfig = {
   paddingLeft?: string,
+  paddingX?: string,
+  paddingY?: string,
   marginBottom?: string,
   gap?: string,
 }
@@ -4645,6 +4666,8 @@ type contextComponentTokensTIMELINESmSubsectionSeparatorConfig = {
 }
 type contextComponentTokensTIMELINESmSubsectionConfig = {
   paddingLeft?: string,
+  paddingX?: string,
+  paddingY?: string,
   marginTop?: string,
   marginBottom?: string,
   marginLeft?: string,
@@ -4669,6 +4692,7 @@ type contextComponentTokensTIMELINESmConfig = {
   track?: contextComponentTokensTIMELINESmTrackConfig,
   indicator?: contextComponentTokensTIMELINESmIndicatorConfig,
   statusColors?: contextComponentTokensTIMELINESmStatusColorsConfig,
+  states?: contextComponentTokensTIMELINESmStatesConfig,
   label?: contextComponentTokensTIMELINESmLabelConfig,
   header?: contextComponentTokensTIMELINESmHeaderConfig,
   subsection?: contextComponentTokensTIMELINESmSubsectionConfig,
@@ -5720,6 +5744,48 @@ type contextComponentTokensSIDEBARV2Config = {
   sm?: contextComponentTokensSIDEBARV2SmConfig,
   lg?: contextComponentTokensSIDEBARV2SmConfig,
 }
+type contextComponentTokensSIDEBARV3SmFrameConfig = {
+  stripHeight?: string,
+  stripPaddingInline?: string,
+  stripBackgroundColor?: string,
+  stripColor?: string,
+  surfaceRadius?: string,
+  surfaceBackgroundColor?: string,
+  surfaceColor?: string,
+}
+type contextComponentTokensSIDEBARV3SmSearchConfig = {
+  padding?: string,
+  shortcutColor?: string,
+}
+type contextComponentTokensSIDEBARV3SmNavigationConfig = {
+  hoverBackgroundColor?: string,
+  selectedBackgroundColor?: string,
+  selectedColor?: string,
+  separatorColor?: string,
+  separatorWidth?: string,
+  separatorOffset?: string,
+  guideColor?: string,
+  guideOffset?: string,
+  motionDuration?: string,
+  feedbackDuration?: string,
+  feedbackEasing?: string,
+}
+type contextComponentTokensSIDEBARV3SmConfig = {
+  container?: contextComponentTokensSIDEBARV2SmContainerConfig,
+  leftPanel?: contextComponentTokensSIDEBARV2SmLeftPanelConfig,
+  header?: contextComponentTokensSIDEBARV2SmHeaderConfig,
+  directory?: contextComponentTokensSIDEBARV2SmDirectoryConfig,
+  footer?: contextComponentTokensSIDEBARV2SmFooterConfig,
+  primarySidebar?: contextComponentTokensMENUV2SmSearchIconConfig,
+  secondarySidebar?: contextComponentTokensSIDEBARV2SmSecondarySidebarConfig,
+  frame?: contextComponentTokensSIDEBARV3SmFrameConfig,
+  search?: contextComponentTokensSIDEBARV3SmSearchConfig,
+  navigation?: contextComponentTokensSIDEBARV3SmNavigationConfig,
+}
+type contextComponentTokensSIDEBARV3Config = {
+  sm?: contextComponentTokensSIDEBARV3SmConfig,
+  lg?: contextComponentTokensSIDEBARV3SmConfig,
+}
 type contextComponentTokensTABSV2SmTabListActiveIndicatorPositionConfig = {
   bottom?: string,
 }
@@ -6570,6 +6636,7 @@ type contextComponentTokensConfig = {
   @as("RADIOV2") radiov2?: contextComponentTokensRADIOV2Config,
   @as("POPOVERV2") popoverv2?: contextComponentTokensPOPOVERV2Config,
   @as("SIDEBARV2") sidebarv2?: contextComponentTokensSIDEBARV2Config,
+  @as("SIDEBARV3") sidebarv3?: contextComponentTokensSIDEBARV3Config,
   @as("TABSV2") tabsv2?: contextComponentTokensTABSV2Config,
   @as("BREADCRUMBV2") breadcrumbv2?: contextComponentTokensBREADCRUMBV2Config,
   @as("CODEEDITORV2") codeeditorv2?: contextComponentTokensCODEEDITORV2Config,
@@ -7107,6 +7174,11 @@ type responsiveTopbarV2Tokens = {
   sm: topbarV2TokenType,
   lg: topbarV2TokenType,
 }
+type directoryDirectoryTokenTypeSectionSeparatorConfig = {
+  color: string,
+  height: string,
+  offset: string,
+}
 type __typeV1okzr2 = {
   x: string,
   y: string,
@@ -7163,18 +7235,21 @@ type __typeV1c78s = {
 }
 type __typeV1g3k0 = __typeV1c78s
 type __typeV1cbrj = {
+  straightGuideOffset?: string,
   itemInset: string,
   itemPaddingLeft: string,
   elbowTop: string,
   elbowHeight: string,
   elbowWidthOffset: string,
 }
+type __typeAaj66 = __typeV1cbrj
 type __typeQic2i = {
   paddingLeft: string,
   marginTop: string,
   border: __typeV1c78s,
   connector: __typeV1cbrj,
 }
+type __typeK7ay2 = __typeQic2i
 type __typeUgntd = __typeQic2i
 type directoryDirectoryTokenTypeSectionItemListConfig = {
   gap: string,
@@ -7183,6 +7258,7 @@ type directoryDirectoryTokenTypeSectionItemListConfig = {
 }
 type directoryDirectoryTokenTypeSectionConfig = {
   gap: string,
+  separator?: directoryDirectoryTokenTypeSectionSeparatorConfig,
   header: directoryDirectoryTokenTypeSectionHeaderConfig,
   itemList: directoryDirectoryTokenTypeSectionItemListConfig,
 }
@@ -7965,6 +8041,143 @@ type responsiveSidebarV2Tokens = {
   sm: sidebarV2TokensType,
   lg: sidebarV2TokensType,
 }
+type sidebarV3SidebarV3TokensTypeContainerHoverPreviewConfig = {
+  boxShadow: string,
+}
+type sidebarV3SidebarV3TokensTypeContainerMaxWidthConfig = {
+  withLeftPanel: string,
+  withoutLeftPanel: string,
+  iconOnly: string,
+}
+type sidebarV3SidebarV3TokensTypeContainerConfig = {
+  zIndex: string,
+  backgroundColor: string,
+  borderRight: string,
+  hoverPreview: sidebarV3SidebarV3TokensTypeContainerHoverPreviewConfig,
+  maxWidth: sidebarV3SidebarV3TokensTypeContainerMaxWidthConfig,
+}
+type sidebarV3UseThemeBorderConfig = {
+  active: string,
+  default: string,
+  hover: string,
+}
+type sidebarV3SidebarV3TokensTypeLeftPanelItemConfig = {
+  width: string,
+  borderRadius: string,
+  border: sidebarV3UseThemeBorderConfig,
+  backgroundColor: sidebarV3UseThemeBorderConfig,
+}
+type sidebarV3SidebarV3TokensTypeLeftPanelConfig = {
+  width: string,
+  backgroundColor: string,
+  borderRight: string,
+  paddingTop: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  paddingRight: string,
+  gap: string,
+  item: sidebarV3SidebarV3TokensTypeLeftPanelItemConfig,
+}
+type sidebarV3SidebarV3TokensTypeHeaderToggleButtonConfig = {
+  borderRadius: string,
+  padding: string,
+  backgroundColor: sidebarV3UseThemeBorderConfig,
+  width: string,
+  iconColor: string,
+}
+type sidebarV3SidebarV3TokensTypeHeaderConfig = {
+  zIndex: string,
+  backgroundColor: string,
+  paddingTop: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  paddingRight: string,
+  gap: string,
+  borderBottom: string,
+  borderBottomWidth: string,
+  scrolledBorderColor: string,
+  toggleButton: sidebarV3SidebarV3TokensTypeHeaderToggleButtonConfig,
+}
+type sidebarV3SidebarV3TokensTypeDirectoryConfig = {
+  gap: string,
+  paddingTop: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  paddingRight: string,
+}
+type sidebarV3SidebarV3TokensTypeFooterConfig = {
+  zIndex: string,
+  backgroundColor: string,
+  gap: string,
+  paddingTop: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  paddingRight: string,
+  borderTop: string,
+}
+type sidebarV3SidebarV3TokensTypePrimarySidebarConfig = {
+  width: string,
+}
+type sidebarV3SidebarV3TokensTypeSecondarySidebarItemConfig = {
+  width: string,
+  height: string,
+  borderRadius: string,
+  border: sidebarV3UseThemeBorderConfig,
+  backgroundColor: sidebarV3UseThemeBorderConfig,
+}
+type sidebarV3SidebarV3TokensTypeSecondarySidebarConfig = {
+  width: string,
+  borderRight: string,
+  backgroundColor: string,
+  gap: string,
+  paddingTop: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  paddingRight: string,
+  item: sidebarV3SidebarV3TokensTypeSecondarySidebarItemConfig,
+}
+type sidebarV3SidebarV3TokensTypeFrameConfig = {
+  stripHeight: string,
+  stripPaddingInline: string,
+  stripBackgroundColor: string,
+  stripColor: string,
+  surfaceRadius: string,
+  surfaceBackgroundColor: string,
+  surfaceColor: string,
+}
+type sidebarV3SidebarV3TokensTypeSearchConfig = {
+  padding: string,
+  shortcutColor: string,
+}
+type sidebarV3SidebarV3TokensTypeNavigationConfig = {
+  hoverBackgroundColor: string,
+  selectedBackgroundColor: string,
+  selectedColor: string,
+  separatorColor: string,
+  separatorWidth: string,
+  separatorOffset: string,
+  guideColor: string,
+  guideOffset: string,
+  motionDuration: string,
+  feedbackDuration: string,
+  feedbackEasing: string,
+}
+type sidebarV3TokensType = {
+  container: sidebarV3SidebarV3TokensTypeContainerConfig,
+  leftPanel: sidebarV3SidebarV3TokensTypeLeftPanelConfig,
+  header: sidebarV3SidebarV3TokensTypeHeaderConfig,
+  directory: sidebarV3SidebarV3TokensTypeDirectoryConfig,
+  footer: sidebarV3SidebarV3TokensTypeFooterConfig,
+  primarySidebar: sidebarV3SidebarV3TokensTypePrimarySidebarConfig,
+  secondarySidebar: sidebarV3SidebarV3TokensTypeSecondarySidebarConfig,
+  frame: sidebarV3SidebarV3TokensTypeFrameConfig,
+  search: sidebarV3SidebarV3TokensTypeSearchConfig,
+  navigation: sidebarV3SidebarV3TokensTypeNavigationConfig,
+}
+type responsiveSidebarV3Tokens = {
+  sm: sidebarV3TokensType,
+  lg: sidebarV3TokensType,
+}
 type codeEditorV2CodeEditorV2TokensHeaderIconConfig = {
   width: string,
 }
@@ -8397,6 +8610,7 @@ type contextThemeContextTypeComponentTokensConfig = {
   @as("RADIOV2") radiov2: SelectorV2Types.responsiveRadioV2Tokens,
   @as("POPOVERV2") popoverv2: PopoverV2Types.responsivePopoverV2Tokens,
   @as("SIDEBARV2") sidebarv2: responsiveSidebarV2Tokens,
+  @as("SIDEBARV3") sidebarv3: responsiveSidebarV3Tokens,
   @as("TABSV2") tabsv2: TabsV2Types.responsiveTabsV2Tokens,
   @as("BREADCRUMBV2") breadcrumbv2: BreadcrumbV2Types.responsiveBreadcrumbV2Tokens,
   @as("CODEEDITORV2") codeeditorv2: responsiveCodeEditorV2Tokens,
@@ -49700,6 +49914,7 @@ module SeriesOptionsType = {
   external asSeriesXrangeOptions: t<'a, 'b, 'c> => seriesXrangeOptions<'b, 'a, 'c> = "%identity"
   external fromSeriesZigzagOptions: seriesZigzagOptions<'a, 'b, 'c> => t<'a, 'b, 'c> = "%identity"
   external asSeriesZigzagOptions: t<'a, 'b, 'c> => seriesZigzagOptions<'a, 'b, 'c> = "%identity"
+  @get external type_: t<'a, 'b, 'c> => string = "type"
 }
 module PointTarget = {
   type t = pointTarget_t
@@ -49707,6 +49922,7 @@ module PointTarget = {
   external asPoint: t => point<'a, 'b, 'c> = "%identity"
   external fromAnnotationMockPointOptionsObject: annotationMockPointOptionsObject => t = "%identity"
   external asAnnotationMockPointOptionsObject: t => annotationMockPointOptionsObject = "%identity"
+  @get external x: t => float = "x"
 }
 module ChartsLegendItemClickEventObjectLegendItem = {
   type t = chartsLegendItemClickEventObjectLegendItem_t
@@ -49723,6 +49939,12 @@ module ChartsLegendAllItems = {
   external asPoint: t => point<'a, 'b, 'c> = "%identity"
   external fromSeries: series<'a, 'b, 'c> => t = "%identity"
   external asSeries: t => series<'a, 'b, 'c> = "%identity"
+  @get external index: t => int = "index"
+  @get external name: t => string = "name"
+  @get external selected: t => bool = "selected"
+  @get external visible: t => bool = "visible"
+  @get external onMouseOut: t => unit => unit = "onMouseOut"
+  @get external setVisible: t => (option<bool>, option<bool>) => unit = "setVisible"
 }
 module AxisPlotLinesOptions = {
   type t = axisPlotLinesOptions_t
@@ -50089,6 +50311,17 @@ type dateRangePickerProps = {
   renderDay?: renderDayConfig => React.element,
   onVisibleMonthsChange?: array<calendarMonth> => unit,
 }
+type directoryMotion = {
+  duration: string,
+  easing: string,
+}
+type directoryAppearance = {
+  emphasizeSelectedAncestors?: bool,
+  iconColorMode?: directoryColorMode,
+  chevronColorMode?: directoryColorMode,
+  connectorMode?: directoryConnectorMode,
+  collapseIconMotion?: directoryMotion,
+}
 type rec navbarItem = {
   label: string,
   id?: string,
@@ -50323,6 +50556,11 @@ type secondarySidebarInfo = {
   buttonProps?: ReactTypes.reactSidebarPropsPrimaryActionButtonPropsConfig,
   footerSlot?: React.element,
 }
+type directoryDisclosureMotion = {
+  duration: string,
+  fadeDuration: string,
+  easing: string,
+}
 type sidebarV2MerchantInfoItemsConfig = {
   label: string,
   value: string,
@@ -50344,6 +50582,12 @@ type sidebarV2MobileNavigationItem = {
   isSelected?: bool,
   showOnMobile?: bool,
   sectionLabel?: string,
+}
+type sidebarV3SearchProps = {
+  size?: inputSizeV2,
+  value: string,
+  shortcut?: string,
+  inputRef?: React.ref<Nullable.t<Dom.element>>,
 }
 type topbarV2MerchantInfoV2ItemsConfig = {
   label: string,
@@ -50720,6 +50964,8 @@ module IMouseTarget = {
   external asIMouseTargetOverviewRuler: t => iMouseTargetUnknown = "%identity"
   external fromIMouseTargetOutsideEditor: iMouseTargetOutsideEditor => t = "%identity"
   external asIMouseTargetOutsideEditor: t => iMouseTargetOutsideEditor = "%identity"
+  @get external element: t => string = "element"
+  @get external mouseColumn: t => float = "mouseColumn"
 }
 type iEditorMouseEvent = {
   event: iMouseEvent,
@@ -53179,3 +53425,175 @@ module InputsV2Dropdown = {
   external fromTextInputV2Dropdowns: array<textInputV2Dropdown> => t = "%identity"
   external asTextInputV2Dropdowns: t => array<textInputV2Dropdown> = "%identity"
 }
+external contextComponentTokensSEARCHINPUTSmConfigFromFull: InputsTypes.searchInputTokensType => contextComponentTokensSEARCHINPUTSmConfig =
+  "%identity"
+external contextComponentTokensTEXTAREASmConfigFromFull: InputsTypes.textAreaTokensType => contextComponentTokensTEXTAREASmConfig =
+  "%identity"
+external contextComponentTokensTEXTAREAV2SmConfigFromFull: textAreaV2TokensType => contextComponentTokensTEXTAREAV2SmConfig =
+  "%identity"
+external contextComponentTokensTEXTAREAV2SmTopContainerConfigFromFull: inputLabelsV2Tokens => contextComponentTokensTEXTAREAV2SmTopContainerConfig =
+  "%identity"
+external contextComponentTokensTEXTAREAV2SmBottomContainerConfigFromFull: inputFooterV2Tokens => contextComponentTokensTEXTAREAV2SmBottomContainerConfig =
+  "%identity"
+external contextComponentTokensSWITCHSmConfigFromFull: SwitchTypes.switchTokensType => contextComponentTokensSWITCHSmConfig =
+  "%identity"
+external contextComponentTokensTEXTINPUTSmConfigFromFull: InputsTypes.textInputTokensType => contextComponentTokensTEXTINPUTSmConfig =
+  "%identity"
+external contextComponentTokensNUMBERINPUTSmConfigFromFull: InputsTypes.numberInputTokensType => contextComponentTokensNUMBERINPUTSmConfig =
+  "%identity"
+external contextComponentTokensALERTSmConfigFromFull: AlertTypes.alertTokenType => contextComponentTokensALERTSmConfig =
+  "%identity"
+external contextComponentTokensOTPINPUTSmConfigFromFull: InputsTypes.otpInputTokensType => contextComponentTokensOTPINPUTSmConfig =
+  "%identity"
+external contextComponentTokensTOOLTIPSmConfigFromFull: TooltipTypes.tooltipTokensType => contextComponentTokensTOOLTIPSmConfig =
+  "%identity"
+external contextComponentTokensUNITINPUTSmConfigFromFull: InputsTypes.unitInputTokensType => contextComponentTokensUNITINPUTSmConfig =
+  "%identity"
+external contextComponentTokensMULTIVALUEINPUTSmConfigFromFull: InputsTypes.multiValueInputTokensType => contextComponentTokensMULTIVALUEINPUTSmConfig =
+  "%identity"
+external contextComponentTokensDROPDOWNINPUTSmConfigFromFull: InputsTypes.dropdownInputTokensType => contextComponentTokensDROPDOWNINPUTSmConfig =
+  "%identity"
+external contextComponentTokensCHECKBOXSmConfigFromFull: CheckboxTypes.checkboxTokensType => contextComponentTokensCHECKBOXSmConfig =
+  "%identity"
+external contextComponentTokensTABSSmConfigFromFull: TabsTypes.tabsTokensType => contextComponentTokensTABSSmConfig =
+  "%identity"
+external contextComponentTokensBUTTONSmConfigFromFull: ButtonTypes.buttonTokensType => contextComponentTokensBUTTONSmConfig =
+  "%identity"
+external contextComponentTokensMODALSmConfigFromFull: ModalTypes.modalTokensType => contextComponentTokensMODALSmConfig =
+  "%identity"
+external contextComponentTokensBREADCRUMBSmConfigFromFull: BreadcrumbTypes.breadcrumbTokenType => contextComponentTokensBREADCRUMBSmConfig =
+  "%identity"
+external contextComponentTokensPOPOVERSmConfigFromFull: PopoverTypes.popoverTokenType => contextComponentTokensPOPOVERSmConfig =
+  "%identity"
+external contextComponentTokensMENUSmConfigFromFull: menuTokensType => contextComponentTokensMENUSmConfig =
+  "%identity"
+external contextComponentTokensMENUV2SmConfigFromFull: menuV2TokensType => contextComponentTokensMENUV2SmConfig =
+  "%identity"
+external contextComponentTokensMENUV2SmGroupItemBackgroundColorConfigFromFull: menuV2VariantToken => contextComponentTokensMENUV2SmGroupItemBackgroundColorConfig =
+  "%identity"
+external contextComponentTokensMENUV2SmGroupItemTextColorConfigFromFull: menuV2VariantToken => contextComponentTokensMENUV2SmGroupItemTextColorConfig =
+  "%identity"
+external contextComponentTokensMULTISELECTSmConfigFromFull: MultiSelectTypes.multiSelectTokensType => contextComponentTokensMULTISELECTSmConfig =
+  "%identity"
+external contextComponentTokensSINGLESELECTSmConfigFromFull: SingleSelectTypes.singleSelectTokensType => contextComponentTokensSINGLESELECTSmConfig =
+  "%identity"
+external contextComponentTokensTABLESmHeaderConfigFromFull: DataTableTypes.headerType => contextComponentTokensTABLESmHeaderConfig =
+  "%identity"
+external contextComponentTokensTABLESmDataTableBulkActionsConfigFromFull: DataTableTypes.bulkActionsType => contextComponentTokensTABLESmDataTableBulkActionsConfig =
+  "%identity"
+external contextComponentTokensCALENDARSmConfigFromFull: calendarTokenType => contextComponentTokensCALENDARSmConfig =
+  "%identity"
+external contextComponentTokensTIMEPICKERSmConfigFromFull: TimePickerTypes.timePickerTokensType => contextComponentTokensTIMEPICKERSmConfig =
+  "%identity"
+external contextComponentTokensACCORDIONSmConfigFromFull: AccordionTypes.accordionTokenType => contextComponentTokensACCORDIONSmConfig =
+  "%identity"
+external contextComponentTokensSTATCARDSmConfigFromFull: StatCardTypes.statCardTokenType => contextComponentTokensSTATCARDSmConfig =
+  "%identity"
+external contextComponentTokensPROGRESSBARSmConfigFromFull: ProgressBarTypes.progressBarTokenType => contextComponentTokensPROGRESSBARSmConfig =
+  "%identity"
+external contextComponentTokensDRAWERSmConfigFromFull: DrawerTypes.drawerTokensType => contextComponentTokensDRAWERSmConfig =
+  "%identity"
+external contextComponentTokensCHARTSSmConfigFromFull: ChartsSharedTypes.chartTokensType => contextComponentTokensCHARTSSmConfig =
+  "%identity"
+external contextComponentTokensSTEPPERSmConfigFromFull: StepperTypes.stepperTokensType => contextComponentTokensSTEPPERSmConfig =
+  "%identity"
+external contextComponentTokensKEYVALUEPAIRSmConfigFromFull: KeyValuePairTypes.keyValuePairTokensType => contextComponentTokensKEYVALUEPAIRSmConfig =
+  "%identity"
+external contextComponentTokensCARDSmConfigFromFull: CardTypes.cardTokenType => contextComponentTokensCARDSmConfig =
+  "%identity"
+external contextComponentTokensCARDV2SmConfigFromFull: CardV2Types.cardV2TokensType => contextComponentTokensCARDV2SmConfig =
+  "%identity"
+external contextComponentTokensSKELETONSmConfigFromFull: SkeletonTypes.skeletonTokensType => contextComponentTokensSKELETONSmConfig =
+  "%identity"
+external contextComponentTokensSPINNERSmConfigFromFull: SpinnerTypes.spinnerTokensType => contextComponentTokensSPINNERSmConfig =
+  "%identity"
+external contextComponentTokensEMPTYSTATESmSmConfigFromFull: EmptyStateTypes.emptyStateSizeTokens => contextComponentTokensEMPTYSTATESmSmConfig =
+  "%identity"
+external contextComponentTokensTOPBARSmConfigFromFull: TopbarTypes.topbarTokenType => contextComponentTokensTOPBARSmConfig =
+  "%identity"
+external contextComponentTokensTOPBARV2SmConfigFromFull: topbarV2TokenType => contextComponentTokensTOPBARV2SmConfig =
+  "%identity"
+external contextComponentTokensAVATARSmConfigFromFull: AvatarTypes.avatarTokensType => contextComponentTokensAVATARSmConfig =
+  "%identity"
+external contextComponentTokensAVATARGROUPSmConfigFromFull: AvatarGroupTypes.avatarGroupTokensType => contextComponentTokensAVATARGROUPSmConfig =
+  "%identity"
+external contextComponentTokensSIDEBARSmConfigFromFull: SidebarTypes.sidebarTokenType => contextComponentTokensSIDEBARSmConfig =
+  "%identity"
+external contextComponentTokensDIRECTORYSmConfigFromFull: directoryTokenType => contextComponentTokensDIRECTORYSmConfig =
+  "%identity"
+external contextComponentTokensMOBILENAVIGATIONSmConfigFromFull: SidebarTypes.mobileNavigationTokenType => contextComponentTokensMOBILENAVIGATIONSmConfig =
+  "%identity"
+external contextComponentTokensMOBILENAVIGATIONV2SmConfigFromFull: mobileNavigationV2TokenType => contextComponentTokensMOBILENAVIGATIONV2SmConfig =
+  "%identity"
+external contextComponentTokensUPLOADSmConfigFromFull: UploadTypes.uploadTokenType => contextComponentTokensUPLOADSmConfig =
+  "%identity"
+external contextComponentTokensCODEBLOCKSmConfigFromFull: CodeBlockTypes.codeBlockTokenType => contextComponentTokensCODEBLOCKSmConfig =
+  "%identity"
+external contextComponentTokensBUTTONGROUPSmConfigFromFull: ButtonGroupTypes.buttonGroupTokensType => contextComponentTokensBUTTONGROUPSmConfig =
+  "%identity"
+external contextComponentTokensTIMELINESmConfigFromFull: TimelineTypes.timelineTokensType => contextComponentTokensTIMELINESmConfig =
+  "%identity"
+external contextComponentTokensALERTV2SmConfigFromFull: AlertV2Types.alertV2TokensType => contextComponentTokensALERTV2SmConfig =
+  "%identity"
+external contextComponentTokensACCORDIONV2SmConfigFromFull: AccordionV2Types.accordionV2TokensType => contextComponentTokensACCORDIONV2SmConfig =
+  "%identity"
+external contextComponentTokensSNACKBARV2SmConfigFromFull: SnackbarV2Types.snackbarV2TokensType => contextComponentTokensSNACKBARV2SmConfig =
+  "%identity"
+external contextComponentTokensSWITCHV2SmConfigFromFull: SelectorV2Types.switchV2TokensType => contextComponentTokensSWITCHV2SmConfig =
+  "%identity"
+external contextComponentTokensSINGLESELECTV2SmConfigFromFull: singleSelectV2TokensType => contextComponentTokensSINGLESELECTV2SmConfig =
+  "%identity"
+external contextComponentTokensMULTISELECTV2SmConfigFromFull: multiSelectV2TokensType => contextComponentTokensMULTISELECTV2SmConfig =
+  "%identity"
+external contextComponentTokensAVATARV2SmConfigFromFull: AvatarV2Types.avatarV2TokensType => contextComponentTokensAVATARV2SmConfig =
+  "%identity"
+external contextComponentTokensTEXTINPUTV2SmConfigFromFull: textInputV2TokensType => contextComponentTokensTEXTINPUTV2SmConfig =
+  "%identity"
+external contextComponentTokensCHARTSV2SmConfigFromFull: chartV2TokensType => contextComponentTokensCHARTSV2SmConfig =
+  "%identity"
+external contextComponentTokensCHECKBOXV2SmConfigFromFull: SelectorV2Types.checkboxV2TokensType => contextComponentTokensCHECKBOXV2SmConfig =
+  "%identity"
+external contextComponentTokensSTATCARDV2SmConfigFromFull: StatCardV2Types.statCardV2TokensType => contextComponentTokensSTATCARDV2SmConfig =
+  "%identity"
+external contextComponentTokensTOOLTIPV2SmConfigFromFull: TooltipV2Types.tooltipV2TokensType => contextComponentTokensTOOLTIPV2SmConfig =
+  "%identity"
+external contextComponentTokensRADIOV2SmConfigFromFull: SelectorV2Types.radioV2TokensType => contextComponentTokensRADIOV2SmConfig =
+  "%identity"
+external contextComponentTokensPOPOVERV2SmConfigFromFull: PopoverV2Types.popoverV2TokenType => contextComponentTokensPOPOVERV2SmConfig =
+  "%identity"
+external contextComponentTokensSIDEBARV2SmConfigFromFull: sidebarV2TokensType => contextComponentTokensSIDEBARV2SmConfig =
+  "%identity"
+external contextComponentTokensSIDEBARV3SmConfigFromFull: sidebarV3TokensType => contextComponentTokensSIDEBARV3SmConfig =
+  "%identity"
+external contextComponentTokensTABSV2SmConfigFromFull: TabsV2Types.tabsV2TokensType => contextComponentTokensTABSV2SmConfig =
+  "%identity"
+external contextComponentTokensBREADCRUMBV2SmConfigFromFull: BreadcrumbV2Types.breadcrumbV2TokensType => contextComponentTokensBREADCRUMBV2SmConfig =
+  "%identity"
+external contextComponentTokensCODEEDITORV2SmConfigFromFull: codeEditorV2Tokens => contextComponentTokensCODEEDITORV2SmConfig =
+  "%identity"
+external contextComponentTokensPROGRESSBARV2SmConfigFromFull: ProgressBarV2Types.progressBarV2TokenType => contextComponentTokensPROGRESSBARV2SmConfig =
+  "%identity"
+external contextComponentTokensMULTIVALUEINPUTV2SmConfigFromFull: multiValueInputV2TokensType => contextComponentTokensMULTIVALUEINPUTV2SmConfig =
+  "%identity"
+external contextComponentTokensNUMBERINPUTV2SmConfigFromFull: numberInputV2TokensType => contextComponentTokensNUMBERINPUTV2SmConfig =
+  "%identity"
+external contextComponentTokensNUMBERINPUTV2SmFloatingLabelsConfigFromFull: floatingLabelsV2Tokens => contextComponentTokensNUMBERINPUTV2SmFloatingLabelsConfig =
+  "%identity"
+external contextComponentTokensOTPINPUTV2SmConfigFromFull: otpInputV2TokensType => contextComponentTokensOTPINPUTV2SmConfig =
+  "%identity"
+external contextComponentTokensSEARCHINPUTV2SmConfigFromFull: searchInputV2TokensType => contextComponentTokensSEARCHINPUTV2SmConfig =
+  "%identity"
+external contextComponentTokensCHATINPUTV2MOBILEConfigFromFull: chatInputV2MobileTokensType => contextComponentTokensCHATINPUTV2MOBILEConfig =
+  "%identity"
+external contextComponentTokensUPLOADV2SmConfigFromFull: uploadV2TokensType => contextComponentTokensUPLOADV2SmConfig =
+  "%identity"
+external contextComponentTokensMODALV2SmConfigFromFull: ModalV2Types.modalV2TokensType => contextComponentTokensMODALV2SmConfig =
+  "%identity"
+external contextComponentTokensSLIDERSmSmConfigFromFull: SliderTypes.sliderTokenSizeBlock => contextComponentTokensSLIDERSmSmConfig =
+  "%identity"
+external contextComponentTokensSLIDERSmPrimaryConfigFromFull: SliderTypes.sliderTokenVariantBlock => contextComponentTokensSLIDERSmPrimaryConfig =
+  "%identity"
+external contextComponentTokensSELECTSmConfigFromFull: SelectTypes.selectTokenTypes => contextComponentTokensSELECTSmConfig =
+  "%identity"
+external editorGetMonacoViewModeOptionsConfigFromFull: iEditorOptions => editorGetMonacoViewModeOptionsConfig =
+  "%identity"
