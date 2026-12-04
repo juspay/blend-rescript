@@ -34,25 +34,27 @@ on:
         default: false
         type: boolean
 
+# Least privilege: the workflow default is read-only; only the `release` job gets the write scopes it
+# uses (contents: tag + re-release commit, packages: GitHub Packages, id-token: npm OIDC provenance).
+# `issues`/`pull-requests: write` were semantic-release leftovers — nothing here uses them.
 permissions:
-  contents: write
-  packages: write
-  issues: write
-  pull-requests: write
-  id-token: write
+  contents: read
 
 jobs:
   test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           # Normal release → main (empty input). Re-release → the given branch.
           ref: ${{ github.event.inputs.ref || github.ref }}
+          persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: "24"
           cache: "npm"
@@ -73,27 +75,30 @@ jobs:
     permissions:
       contents: write
       packages: write
-      issues: write
-      pull-requests: write
       id-token: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ github.event.inputs.ref || github.ref }}
           fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # Don't leave the token in .git/config for every later step (npm ci, generate, build run
+          # third-party code). The two steps that push authenticate per-command instead (GH_TOKEN below).
+          persist-credentials: false
 
       # Node 24 ships npm 11.12.x natively, which clears the >= 11.5.1 floor that
       # npm OIDC trusted publishing requires (https://docs.npmjs.com/trusted-publishers).
       # This avoids the fragile `npm install -g npm@latest` upgrade, which can fail
       # against a corrupted GitHub toolcache (actions/runner-images#13883).
       - name: Setup Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
-          cache: "npm"
+          # No npm cache in the job that publishes: a cache entry written by another run could be
+          # restored here and shipped in the package (cache poisoning). Off explicitly, since
+          # setup-node can enable it automatically.
+          package-manager-cache: false
 
       - name: Confirm npm supports OIDC trusted publishing
         run: npm --version
@@ -112,10 +117,16 @@ jobs:
       # Normal release: version = package.json (1:1 with blend), as before.
       # Re-release (ref set): compute the next `-N` on top of package.json's base
       # version, write it, and refresh the lockfile.
+      # Workflow inputs and step outputs are passed through env, never `${{ }}`-expanded into the
+      # script: expansion pastes the text into the shell before it runs, so a crafted value would run as
+      # code (template injection).
       - name: Resolve package name + version + dist-tag
         id: meta
+        env:
+          INPUT_REF: ${{ github.event.inputs.ref }}
+          INPUT_DIST_TAG: ${{ github.event.inputs.dist_tag }}
         run: |
-          REF="${{ github.event.inputs.ref }}"
+          REF="$INPUT_REF"
           NAME=$(node -p "require('./package.json').name")
           if [ -n "$REF" ]; then
             RAW=$(node -p "require('./package.json').version")
@@ -149,7 +160,7 @@ jobs:
           #  - Prerelease (e.g. 0.0.37-beta.6) → `beta`, so a beta NEVER moves `latest`.
           #  - Stable (e.g. 0.0.37) → `latest`, set EXPLICITLY because with 1:1
           #    versioning the 0.0.x line is lower than the legacy 1.0.2 still on npm.
-          DTAG="${{ github.event.inputs.dist_tag }}"
+          DTAG="$INPUT_DIST_TAG"
           if [ -z "$DTAG" ]; then
             if [[ "$VERSION" =~ -(beta|alpha|rc) ]]; then DTAG=beta; else DTAG=latest; fi
           fi
@@ -161,9 +172,12 @@ jobs:
 
       - name: Check npm registry
         id: npm
+        env:
+          PKG_NAME: ${{ steps.meta.outputs.name }}
+          PKG_VERSION: ${{ steps.meta.outputs.version }}
         run: |
-          if npm view "${{ steps.meta.outputs.name }}@${{ steps.meta.outputs.version }}" version >/dev/null 2>&1; then
-            echo "${{ steps.meta.outputs.name }}@${{ steps.meta.outputs.version }} already on npm — skipping."
+          if npm view "$PKG_NAME@$PKG_VERSION" version >/dev/null 2>&1; then
+            echo "$PKG_NAME@$PKG_VERSION already on npm — skipping."
             echo "exists=true" >> $GITHUB_OUTPUT
           else
             echo "exists=false" >> $GITHUB_OUTPUT
@@ -171,54 +185,72 @@ jobs:
 
       - name: Publish to npm with OIDC provenance
         if: steps.npm.outputs.exists == 'false'
+        env:
+          PKG_VERSION: ${{ steps.meta.outputs.version }}
+          DIST_TAG: ${{ steps.meta.outputs.tag }}
         run: |
-          echo "Publishing ${{ steps.meta.outputs.version }} to npm under dist-tag '${{ steps.meta.outputs.tag }}'..."
-          npm publish --provenance --access public --tag "${{ steps.meta.outputs.tag }}"
+          echo "Publishing $PKG_VERSION to npm under dist-tag '$DIST_TAG'..."
+          npm publish --provenance --access public --tag "$DIST_TAG"
           echo "Published to npm successfully!"
 
       # Re-release only: commit the version bump back onto the source branch so its
       # package.json records the shipped `-N` (normal releases already carry it).
       - name: Commit re-release version bump
         if: steps.meta.outputs.rerelease == 'true' && steps.npm.outputs.exists == 'false'
+        env:
+          PKG_VERSION: ${{ steps.meta.outputs.version }}
+          INPUT_REF: ${{ github.event.inputs.ref }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore(release): binding-only re-release ${{ steps.meta.outputs.version }}" || echo "Nothing to commit."
-          git push origin "HEAD:${{ github.event.inputs.ref }}"
+          git commit -am "chore(release): binding-only re-release $PKG_VERSION" || echo "Nothing to commit."
+          # Credentials for this one command only (checkout no longer persists them).
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')"
+          git -c "http.https://github.com/.extraheader=$AUTH" push origin "HEAD:$INPUT_REF"
 
       # Tag AFTER a successful npm publish, and tolerate an existing tag, so a
       # mid-run failure can't leave a pushed tag that permanently breaks re-runs.
       - name: Create git tag
         if: steps.npm.outputs.exists == 'false'
+        env:
+          PKG_VERSION: ${{ steps.meta.outputs.version }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          V="v${{ steps.meta.outputs.version }}"
+          V="v$PKG_VERSION"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --tags origin "$V" | grep -q "$V"; then
+          # Credentials for these commands only (checkout no longer persists them).
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')"
+          if git -c "http.https://github.com/.extraheader=$AUTH" ls-remote --tags origin "$V" | grep -q "$V"; then
             echo "Tag $V already exists — skipping."
           else
             git tag "$V"
-            git push origin "$V"
+            git -c "http.https://github.com/.extraheader=$AUTH" push origin "$V"
           fi
 
       - name: Setup Node for GitHub Packages
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: "24"
           registry-url: "https://npm.pkg.github.com"
           scope: "@juspay"
+          package-manager-cache: false
 
       # Gated on GitHub Packages' own state (not the npm check) and idempotent —
       # so it retries on a later run if a previous run published to npm but failed here.
       - name: Publish to GitHub Packages
         run: |
-          NAME="${{ steps.meta.outputs.name }}"; VERSION="${{ steps.meta.outputs.version }}"
+          NAME="$PKG_NAME"; VERSION="$PKG_VERSION"
           if npm view "$NAME@$VERSION" version --registry https://npm.pkg.github.com >/dev/null 2>&1; then
             echo "$NAME@$VERSION already on GitHub Packages — skipping."
             exit 0
           fi
           echo "Publishing to GitHub Packages..."
-          npm publish --access public --no-git-checks --tag "${{ steps.meta.outputs.tag }}" --registry https://npm.pkg.github.com
+          npm publish --access public --no-git-checks --tag "$DIST_TAG" --registry https://npm.pkg.github.com
           echo "Published to GitHub Packages successfully!"
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PKG_NAME: ${{ steps.meta.outputs.name }}
+          PKG_VERSION: ${{ steps.meta.outputs.version }}
+          DIST_TAG: ${{ steps.meta.outputs.tag }}
