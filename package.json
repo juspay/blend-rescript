@@ -1,6 +1,6 @@
 {
   "name": "@juspay/rescript-blend",
-  "version": "0.0.39-beta.5-1",
+  "version": "0.0.39-beta.5",
   "description": "ReScript bindings for @juspay/blend-design-system",
   "scripts": {
     "build": "rescript",
