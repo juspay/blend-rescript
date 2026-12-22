@@ -1,4 +1,4 @@
-# Binding report — `@juspay/blend-design-system@0.0.39-beta.5`
+# Binding report — `@juspay/blend-design-system@0.0.39`
 
 **236** components · ✅ **227** usable · 🔍 **9** need review · 🛑 **0** broken
 
