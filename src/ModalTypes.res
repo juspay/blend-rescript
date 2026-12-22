@@ -93,6 +93,7 @@ type modalProps = {
   minWidth?: string,
   useDrawerOnMobile?: bool,
   skeleton?: modalSkeletonProps,
+  initialFocusRef?: React.ref<Nullable.t<Dom.element>>,
   maxWidth?: string,
   maxHeight?: string,
   minHeight?: string,

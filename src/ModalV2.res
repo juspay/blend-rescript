@@ -11,6 +11,7 @@ type props = {
   dimensions?: ModalV2Types.modalV2Dimensions,
   useDrawerOnMobile?: bool,
   skeleton?: ModalV2Types.modalV2BodySkeletonProps,
+  initialFocusRef?: React.ref<Nullable.t<Dom.element>>,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 
