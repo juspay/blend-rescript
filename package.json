@@ -1,6 +1,6 @@
 {
   "name": "@juspay/rescript-blend",
-  "version": "0.0.39",
+  "version": "0.0.39-1",
   "description": "ReScript bindings for @juspay/blend-design-system",
   "scripts": {
     "build": "rescript",
@@ -14,6 +14,7 @@
   "files": [
     "src/**/*.res",
     "src/**/*.resi",
+    "src/.bindgen-manifest.json",
     "rescript.json",
     "README.md",
     "LICENSE"
@@ -52,7 +53,7 @@
     "rescript-webapi": ">=0.10.0"
   },
   "devDependencies": {
-    "@juspay/rescript-bindgen": "1.4.0-beta.11",
+    "@juspay/rescript-bindgen": "1.4.0-beta.12",
     "@rescript/react": "^0.15.0",
     "rescript": "^12.2.0",
     "rescript-webapi": "^0.10.0"
