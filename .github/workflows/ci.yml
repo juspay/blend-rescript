@@ -30,6 +30,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Release version regression tests
+        run: node --test scripts/test-release.mjs
+
       - name: Format check
         run: npm run format:check
 

@@ -57,7 +57,7 @@ The wrapper formats the output (`rescript format`) and **fails the run if any co
 
 ## Syncing with upstream — 1:1 versioning
 
-`@juspay/rescript-blend@X` ships the bindings for `@juspay/blend-design-system@X`; the version numbers match. A binding-only re-release for an unchanged Blend version uses a `-N` suffix (`0.0.36` → `0.0.36-1`).
+`@juspay/rescript-blend@X` ships the bindings for `@juspay/blend-design-system@X`; the version numbers match. A binding-only re-release for an unchanged Blend version uses a `-N` suffix for stable bases (`0.0.36` → `0.0.36-1`) or a numeric `.N` identifier for prerelease bases (`0.0.36-beta.5` → `0.0.36-beta.5.1`). Both are prereleases; stable-base re-releases require an exact pin or a non-`latest` tag.
 
 The workflow `sync-bindings.yml`:
 
@@ -86,4 +86,4 @@ Merging a sync PR to `main` runs `release.yml`, which publishes the `package.jso
 - [ ] `npm run format:check` green
 - [ ] `src/_REPORT.md` shows 0 broken components
 - [ ] If bindings changed, reviewed diff against upstream
-- [ ] Version = Blend version (use a `-N` suffix only for a binding-only re-release)
+- [ ] Version = Blend version (use a re-release suffix only for a binding-only re-release)

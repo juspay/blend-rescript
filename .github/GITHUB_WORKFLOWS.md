@@ -90,8 +90,10 @@ Checkout, `npm ci`, `npm run build`, `npm run format:check`.
 5. Publish to GitHub Packages (`npm.pkg.github.com`)
 
 The published version **is** the Blend version (set by the sync PR). For a
-binding-only re-release of an unchanged Blend version, bump with a `-N` suffix
-(`0.0.36` → `0.0.36-1`) before merging.
+binding-only re-release of an unchanged Blend version, the workflow uses `-N`
+for a stable base (`0.0.36` → `0.0.36-1`) or `.N` for a prerelease base
+(`0.0.36-beta.5` → `0.0.36-beta.5.1`). Both are prereleases and cannot
+move `latest`. Stable-base re-releases require an exact pin or non-`latest` tag.
 
 ---
 
