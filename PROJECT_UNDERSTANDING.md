@@ -97,7 +97,7 @@ standalone function bindings. The authoritative, always-current snapshot is
 ## Versioning & sync
 
 - **1:1 versioning:** `@juspay/rescript-blend@X` = bindings for `@juspay/blend-design-system@X`.
-  Binding-only re-release of an unchanged Blend version → `-N` suffix (`0.0.36` → `0.0.36-1`).
+  Binding-only re-release of an unchanged Blend version → `-N` for stable bases (`0.0.36` → `0.0.36-1`) or `.N` for prerelease bases (`0.0.36-beta.5` → `0.0.36-beta.5.1`).
 - **Sync:** `sync-bindings.yml` polls npm daily for a newer stable Blend, regenerates,
   and opens a version-bumped PR (also runnable manually). Merge to `main` → `release.yml`
   publishes that version. See `.github/GITHUB_WORKFLOWS.md`.

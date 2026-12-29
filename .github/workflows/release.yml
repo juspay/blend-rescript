@@ -7,7 +7,9 @@ name: Release and Publish
 #
 # workflow_dispatch adds an on-demand BINDING-ONLY RE-RELEASE path for an OLD blend
 # line that can't go through main (main tracks the newest blend). Pass `ref` = the
-# line's release branch; it cuts the next `-N` (base 0.0.37-beta.5 → -1, -2, …),
+# line's release branch; it cuts the next `-N` for a stable base or `.N` for a
+# prerelease base (0.0.37-beta.5 → 0.0.37-beta.5.1, .2, …). Stable-base
+# re-releases are prereleases, consumed via an exact pin or a non-latest tag. It
 # publishes, tags, and commits the bump back to that branch. Publishing runs from
 # THIS workflow file so it stays within npm's trusted-publisher (OIDC) config.
 # A push, or a dispatch with an empty `ref`, behaves exactly like the normal release.
@@ -115,8 +117,8 @@ jobs:
         run: npm run build
 
       # Normal release: version = package.json (1:1 with blend), as before.
-      # Re-release (ref set): compute the next `-N` on top of package.json's base
-      # version, write it, and refresh the lockfile.
+      # Re-release (ref set): compute the next suffix on top of the exact Blend
+      # dependency version, write it, and refresh the lockfile.
       # Workflow inputs and step outputs are passed through env, never `${{ }}`-expanded into the
       # script: expansion pastes the text into the shell before it runs, so a crafted value would run as
       # code (template injection).
@@ -129,24 +131,39 @@ jobs:
           REF="$INPUT_REF"
           NAME=$(node -p "require('./package.json').name")
           if [ -n "$REF" ]; then
-            RAW=$(node -p "require('./package.json').version")
-            BASE=$(echo "$RAW" | sed -E 's/-[0-9]+$//')
+            # The exact Blend dependency is the base, even after a prior re-release.
+            # Stripping a suffix from our own version is ambiguous for prereleases.
+            BASE=$(node -e '
+              const pkg = require("./package.json");
+              const base = pkg.dependencies?.["@juspay/blend-design-system"] ??
+                pkg.devDependencies?.["@juspay/blend-design-system"];
+              if (typeof base !== "string" || !/^\d+\.\d+\.\d+(?:-[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/.test(base)) {
+                throw new Error("Expected an exact Blend version without build metadata");
+              }
+              process.stdout.write(base);
+            ')
+            SEP="-"
+            if [[ "$BASE" == *-* ]]; then SEP="."; fi
             EXISTING=$(npm view "$NAME" versions --json 2>/dev/null || echo "[]")
-            NEXT=$(EXISTING="$EXISTING" BASE="$BASE" node -e '
+            NEXT=$(EXISTING="$EXISTING" BASE="$BASE" SEP="$SEP" node -e '
               const raw = JSON.parse(process.env.EXISTING || "[]");
               const list = Array.isArray(raw) ? raw : [raw];
-              const prefix = process.env.BASE + "-";
+              const base = process.env.BASE;
+              // Include earlier hyphen-suffixed prereleases in the sequence.
+              const prefixes = [base + process.env.SEP, base + "-"];
               let max = 0;
               for (const s of list) {
-                if (typeof s === "string" && s.startsWith(prefix)) {
+                if (typeof s !== "string") continue;
+                for (const prefix of prefixes) {
+                  if (!s.startsWith(prefix)) continue;
                   const rest = s.slice(prefix.length);
                   if (/^\d+$/.test(rest)) max = Math.max(max, parseInt(rest, 10));
                 }
               }
               process.stdout.write(String(max + 1));
             ')
-            VERSION="${BASE}-${NEXT}"
-            node -e "const p=require('./package.json'); p.version='$VERSION'; require('fs').writeFileSync('./package.json', JSON.stringify(p,null,2)+'\n');"
+            VERSION="${BASE}${SEP}${NEXT}"
+            VERSION="$VERSION" node -e 'const p=require("./package.json"); p.version=process.env.VERSION; require("fs").writeFileSync("./package.json", JSON.stringify(p,null,2)+"\n");'
             npm install --package-lock-only
             echo "rerelease=true" >> $GITHUB_OUTPUT
             echo "Binding-only re-release: $BASE → $VERSION"
@@ -157,14 +174,15 @@ jobs:
           echo "name=$NAME" >> $GITHUB_OUTPUT
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           # Dist-tag policy (explicit input wins):
-          #  - Prerelease (e.g. 0.0.37-beta.6) → `beta`, so a beta NEVER moves `latest`.
+          #  - Any SemVer prerelease (including 0.0.37-1) → `beta`, never `latest`.
+          #    Ignore build metadata when looking for the prerelease separator.
           #  - Stable (e.g. 0.0.37) → `latest`, set EXPLICITLY because with 1:1
           #    versioning the 0.0.x line is lower than the legacy 1.0.2 still on npm.
           DTAG="$INPUT_DIST_TAG"
           if [ -z "$DTAG" ]; then
-            if [[ "$VERSION" =~ -(beta|alpha|rc) ]]; then DTAG=beta; else DTAG=latest; fi
+            if [[ "${VERSION%%+*}" == *-* ]]; then DTAG=beta; else DTAG=latest; fi
           fi
-          if [[ "$DTAG" == "latest" && "$VERSION" =~ -(beta|alpha|rc) ]]; then
+          if [[ "$DTAG" == "latest" && "${VERSION%%+*}" == *-* ]]; then
             echo "Refusing to publish prerelease $VERSION under 'latest'."; exit 1
           fi
           echo "tag=$DTAG" >> $GITHUB_OUTPUT
@@ -194,7 +212,7 @@ jobs:
           echo "Published to npm successfully!"
 
       # Re-release only: commit the version bump back onto the source branch so its
-      # package.json records the shipped `-N` (normal releases already carry it).
+      # package.json records the shipped suffix (normal releases already carry it).
       - name: Commit re-release version bump
         if: steps.meta.outputs.rerelease == 'true' && steps.npm.outputs.exists == 'false'
         env:
