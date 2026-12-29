@@ -13,6 +13,7 @@ type props = {
   endReachedThreshold?: float,
   hasMore?: bool,
   focusIdentityEnabled?: bool,
+  asOption?: bool,
 }
 
 @module("@juspay/blend-design-system")

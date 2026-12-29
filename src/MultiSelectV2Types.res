@@ -1,6 +1,9 @@
 type multiSelectV2SelectionTagType2 =
   | @as("count") Count
   | @as("text") Text
+type multiSelectV2PopupRole =
+  | @as("menu") Menu
+  | @as("listbox") Listbox
 type rec multiSelectV2ItemType2 = {
   label: string,
   value: string,

@@ -156,7 +156,6 @@ type tagsPrimaryTagConfig = {
   overflow?: string,
   paddingY?: CommonTypes.stringOrNumber,
   rightSlot?: React.element,
-  @as("as") as_?: SkeletonTypes.skeletonAs,
   _hover?: PrimitivesTypes.styledBlockProps,
   _highlighted?: PrimitivesTypes.styledBlockProps,
   _focus?: PrimitivesTypes.styledBlockProps,
@@ -164,8 +163,9 @@ type tagsPrimaryTagConfig = {
   _disabled?: PrimitivesTypes.styledBlockProps,
   _visited?: PrimitivesTypes.styledBlockProps,
   _focusVisible?: PrimitivesTypes.styledBlockProps,
+  contentCentered?: bool,
   marginX?: CommonTypes.stringOrNumber,
   marginY?: CommonTypes.stringOrNumber,
-  contentCentered?: bool,
+  @as("as") as_?: SkeletonTypes.skeletonAs,
   variant?: tagVariant,
 }

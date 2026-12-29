@@ -675,6 +675,12 @@ external getTextAreaV2Tokens: (
   unit,
 ) => HighchartsSharedSharedTypes.responsiveTextAreaV2Tokens = "getTextAreaV2Tokens"
 @module("@juspay/blend-design-system")
+external getDrawerV2Tokens: (
+  TokensTypes.foundationTokenType,
+  ~theme: string=?,
+  unit,
+) => HighchartsSharedSharedTypes.responsiveDrawerV2Tokens = "getDrawerV2Tokens"
+@module("@juspay/blend-design-system")
 external useTabsV2Context: unit => TabsV2Types.tabsV2ContextValue = "useTabsV2Context"
 @module("@juspay/blend-design-system")
 external tabsV2Context: React.Context.t<TabsV2Types.tabsV2ContextValue> = "TabsV2Context"

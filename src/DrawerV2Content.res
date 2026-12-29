@@ -58,9 +58,10 @@ type props = {
   onEscapeKeyDown?: ReactEvent.Keyboard.t => unit,
   onPointerDownOutside?: DistTypes.pointerDownOutsideEvent => unit,
   onFocusOutside?: DistTypes.pointerDownOutsideEvent => unit,
-  onInteractOutside?: DrawerV2Types.customEvent => unit,
+  onInteractOutside?: HighchartsSharedSharedTypes.customEvent => unit,
   onOpenAutoFocus?: Dom.event => unit,
   onCloseAutoFocus?: Dom.event => unit,
+  showHandle?: bool,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 

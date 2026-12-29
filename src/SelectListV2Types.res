@@ -92,9 +92,14 @@ type useSelectListNavigationOptions = {
   targets: array<selectListV2FocusTarget>,
   virtualListRef?: React.ref<Nullable.t<VirtualListTypes.virtualListRef>>,
   onTypeahead?: string => unit,
+  onActivate?: string => unit,
+  containerRef?: React.ref<Nullable.t<Dom.element>>,
+  selectedValues?: array<string>,
 }
 type selectListV2UseSelectListNavigationConfig = {
   activeItemIndex: float,
+  activateItem: float => unit,
+  scrollActiveIntoView: unit => unit,
   getItemRef: (float, string) => Nullable.t<Dom.element> => unit,
   handleKeyDown: ReactEvent.Keyboard.t => unit,
   focusFirstItem: unit => unit,

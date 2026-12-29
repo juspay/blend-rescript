@@ -8,6 +8,8 @@ type props = {
   focusIdentityValue?: string,
   asMenuItem?: bool,
   role?: string,
+  id?: string,
+  isActive?: bool,
   tabIndex?: int,
   ariaSelected?: bool,
   ariaSetSize?: float,

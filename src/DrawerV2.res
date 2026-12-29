@@ -28,7 +28,7 @@ type props<'a, 'b> = {
   autoFocus?: bool,
   snapPoints?: array<CommonTypes.stringOrNumber>,
   fadeFromIndex?: float,
-  ref?: React.ref<Nullable.t<Dom.element>>,
+  variant?: HighchartsSharedSharedTypes.drawerV2Variant,
 }
 
 @module("@juspay/blend-design-system")

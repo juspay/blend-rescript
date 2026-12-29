@@ -5,6 +5,8 @@ type props = {
   allowClear?: bool,
   onClear?: unit => unit,
   disabled?: bool,
+  errorMessage?: string,
+  hintText?: string,
   leftSlot?: React.element,
   rightSlot?: React.element,
   onChange?: ReactEvent.Form.t => unit,

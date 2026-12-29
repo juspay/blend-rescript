@@ -31,6 +31,8 @@ type props = {
   customValueLabel?: string,
   menuId?: string,
   menuFooter?: React.element,
+  ariaLabelledBy?: string,
+  ariaLabel?: string,
 }
 
 @module("@juspay/blend-design-system")

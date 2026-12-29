@@ -8,6 +8,7 @@ type props = {
   size: SelectV2Types.selectV2Size2,
   variant: SelectV2Types.selectV2Variant2,
   focusIdentityEnabled?: bool,
+  asOption?: bool,
 }
 
 @module("@juspay/blend-design-system")

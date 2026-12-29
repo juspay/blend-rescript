@@ -87,7 +87,6 @@ type props = {
   overflow?: string,
   paddingY?: CommonTypes.stringOrNumber,
   animate?: bool,
-  @as("as") as_?: SkeletonTypes.skeletonAs,
   _hover?: PrimitivesTypes.styledBlockProps,
   _highlighted?: PrimitivesTypes.styledBlockProps,
   _focus?: PrimitivesTypes.styledBlockProps,
@@ -95,9 +94,10 @@ type props = {
   _disabled?: PrimitivesTypes.styledBlockProps,
   _visited?: PrimitivesTypes.styledBlockProps,
   _focusVisible?: PrimitivesTypes.styledBlockProps,
+  contentCentered?: bool,
   marginX?: CommonTypes.stringOrNumber,
   marginY?: CommonTypes.stringOrNumber,
-  contentCentered?: bool,
+  @as("as") as_?: SkeletonTypes.skeletonAs,
   ref?: React.ref<Nullable.t<Dom.element>>,
 }
 

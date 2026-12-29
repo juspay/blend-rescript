@@ -1,10 +1,10 @@
-# Binding report — `@juspay/blend-design-system@0.0.39`
+# Binding report — `@juspay/blend-design-system@0.0.40-beta.0`
 
-**236** components · ✅ **227** usable · 🔍 **9** need review · 🛑 **0** broken
+**237** components · ✅ **228** usable · 🔍 **9** need review · 🛑 **0** broken
 
-**278** function binding(s) → `BlendDesignSystemBindings.res`.
+**279** function binding(s) → `BlendDesignSystemBindings.res`.
 
-**4714** shared types deduplicated into **85** `*Types.res` modules (referenced qualified — no per-file redeclaration).
+**4734** shared types deduplicated into **84** `*Types.res` modules (referenced qualified — no per-file redeclaration).
 
 ## 🔤 Constructor name collisions
 
@@ -232,6 +232,7 @@ Standalone function exports, emitted as positional `@module external` bindings i
 - `getInputState`
 - `getVerticalInputPadding`
 - `getTextAreaV2Tokens`
+- `getDrawerV2Tokens`
 - `useTabsV2Context`
 - `TabsV2Context`
 - `getTabsV2Tokens`
@@ -429,6 +430,7 @@ _(n loose)_ = some props widened to `string`; they still work, just loosely type
 - DrawerV2Content
 - DrawerV2Description
 - DrawerV2Footer
+- DrawerV2Handle
 - DrawerV2Header
 - DrawerV2NestedRoot
 - DrawerV2Overlay

@@ -486,6 +486,9 @@ type inputStateV2 =
   | @as("focus") Focus
   | @as("error") Error
   | @as("disabled") Disabled
+type drawerV2Variant =
+  | @as("headless") Headless
+  | @as("styled") Styled
 type sidebarV2SidebarV2PropsOnSidebarStateChange =
   | @as("expanded") Expanded
   | @as("collapsed") Collapsed
@@ -6442,6 +6445,66 @@ type contextComponentTokensMODALV2Config = {
   sm?: contextComponentTokensMODALV2SmConfig,
   lg?: contextComponentTokensMODALV2SmConfig,
 }
+type contextComponentTokensDRAWERV2SmOverlayConfig = {
+  backgroundColor?: string,
+  backdropFilter?: string,
+  zIndex?: string,
+}
+type contextComponentTokensDRAWERV2SmContentConfig = {
+  backgroundColor?: string,
+  boxShadow?: string,
+  border?: string,
+  zIndex?: string,
+  offset?: contextComponentTokensTABSSmPaddingSmBoxedConfig2,
+  borderRadius?: contextComponentTokensTABSSmPaddingSmBoxedConfig2,
+  width?: string,
+  maxWidth?: string,
+  maxHeight?: string,
+  snapPointMaxSize?: string,
+}
+type contextComponentTokensDRAWERV2SmHandleConfig = {
+  backgroundColor?: string,
+  borderRadius?: string,
+  width?: string,
+  height?: string,
+  marginTop?: string,
+  marginBottom?: string,
+}
+type contextComponentTokensDRAWERV2SmHeaderConfig = {
+  paddingTop?: string,
+  paddingRight?: string,
+  paddingBottom?: string,
+  paddingLeft?: string,
+  gap?: string,
+  title?: contextComponentTokensMODALV2SmHeaderTextTitleConfig,
+  description?: contextComponentTokensMODALV2SmHeaderTextTitleConfig,
+}
+type contextComponentTokensDRAWERV2SmBodyConfig = {
+  paddingTop?: string,
+  paddingRight?: string,
+  paddingBottom?: string,
+  paddingLeft?: string,
+  color?: string,
+}
+type contextComponentTokensDRAWERV2SmFooterConfig = {
+  paddingTop?: string,
+  paddingRight?: string,
+  paddingBottom?: string,
+  paddingLeft?: string,
+  gap?: string,
+}
+type contextComponentTokensDRAWERV2SmConfig = {
+  overlay?: contextComponentTokensDRAWERV2SmOverlayConfig,
+  content?: contextComponentTokensDRAWERV2SmContentConfig,
+  handle?: contextComponentTokensDRAWERV2SmHandleConfig,
+  header?: contextComponentTokensDRAWERV2SmHeaderConfig,
+  body?: contextComponentTokensDRAWERV2SmBodyConfig,
+  footer?: contextComponentTokensDRAWERV2SmFooterConfig,
+}
+type contextComponentTokensDRAWERV2Config = {
+  sm?: contextComponentTokensDRAWERV2SmConfig,
+  lg?: contextComponentTokensDRAWERV2SmConfig,
+}
 type contextComponentTokensSLIDERSmSmConfig = {
   height?: string,
   trackHeight?: string,
@@ -6650,6 +6713,7 @@ type contextComponentTokensConfig = {
   @as("STEPPERV2") stepperv2?: contextComponentTokensSTEPPERV2Config,
   @as("UPLOADV2") uploadv2?: contextComponentTokensUPLOADV2Config,
   @as("MODALV2") modalv2?: contextComponentTokensMODALV2Config,
+  @as("DRAWERV2") drawerv2?: contextComponentTokensDRAWERV2Config,
   @as("SLIDER") slider?: contextComponentTokensSLIDERConfig,
   @as("SELECT") select?: contextComponentTokensSELECTConfig,
 }
@@ -8537,6 +8601,78 @@ type responsiveUploadV2Tokens = {
   sm: uploadV2TokensType,
   lg: uploadV2TokensType,
 }
+type drawerV2DrawerV2TokensTypeOverlayConfig = {
+  backgroundColor: string,
+  backdropFilter: string,
+  zIndex: string,
+}
+type drawerV2DrawerV2TokensTypeContentOffsetConfig = {
+  top: string,
+  right: string,
+  bottom: string,
+  left: string,
+}
+type drawerV2DrawerV2TokensTypeContentConfig = {
+  backgroundColor: string,
+  boxShadow: string,
+  border: string,
+  zIndex: string,
+  offset: drawerV2DrawerV2TokensTypeContentOffsetConfig,
+  borderRadius: drawerV2DrawerV2TokensTypeContentOffsetConfig,
+  width: string,
+  maxWidth: string,
+  maxHeight: string,
+  snapPointMaxSize: string,
+}
+type drawerV2DrawerV2TokensTypeHandleConfig = {
+  backgroundColor: string,
+  borderRadius: string,
+  width: string,
+  height: string,
+  marginTop: string,
+  marginBottom: string,
+}
+type drawerV2TextTokens = {
+  color: string,
+  fontSize: string,
+  fontWeight: string,
+  lineHeight: string,
+}
+type contextDrawerV2TokensTypeHeaderConfig = {
+  paddingTop: string,
+  paddingRight: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  gap: string,
+  title: drawerV2TextTokens,
+  description: drawerV2TextTokens,
+}
+type contextDrawerV2TokensTypeBodyConfig = {
+  paddingTop: string,
+  paddingRight: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  color: string,
+}
+type contextDrawerV2TokensTypeFooterConfig = {
+  paddingTop: string,
+  paddingRight: string,
+  paddingBottom: string,
+  paddingLeft: string,
+  gap: string,
+}
+type drawerV2TokensType = {
+  overlay: drawerV2DrawerV2TokensTypeOverlayConfig,
+  content: drawerV2DrawerV2TokensTypeContentConfig,
+  handle: drawerV2DrawerV2TokensTypeHandleConfig,
+  header: contextDrawerV2TokensTypeHeaderConfig,
+  body: contextDrawerV2TokensTypeBodyConfig,
+  footer: contextDrawerV2TokensTypeFooterConfig,
+}
+type responsiveDrawerV2Tokens = {
+  sm: drawerV2TokensType,
+  lg: drawerV2TokensType,
+}
 type contextThemeContextTypeComponentTokensConfig = {
   @as("TAGS") tags: TagsTypes.responsiveTagTokens,
   @as("SEARCH_INPUT") searchInput: InputsTypes.responsiveSearchInputTokens,
@@ -8624,6 +8760,7 @@ type contextThemeContextTypeComponentTokensConfig = {
   @as("STEPPERV2") stepperv2: StepperV2Types.responsiveStepperV2Tokens,
   @as("UPLOADV2") uploadv2: responsiveUploadV2Tokens,
   @as("MODALV2") modalv2: ModalV2Types.responsiveModalV2Tokens,
+  @as("DRAWERV2") drawerv2: responsiveDrawerV2Tokens,
   @as("SLIDER") slider: SliderTypes.responsiveSliderTokens,
   @as("SELECT") select: SelectTypes.responsiveSelectTokens,
 }
@@ -50487,6 +50624,9 @@ type inputsV2GetVerticalInputPaddingConfig = {
   top: float,
   bottom: float,
 }
+type customEvent = {
+  ...JsxDOM.domProps,
+}
 type chartV2SkeletonProps = {
   show: bool,
   variant?: SkeletonTypes.skeletonVariant,
@@ -53321,6 +53461,7 @@ type menuListSharedProps = {
   size: SelectV2Types.selectV2Size2,
   variant: SelectV2Types.selectV2Variant2,
   focusIdentityEnabled?: bool,
+  asOption?: bool,
 }
 type flattenedItem = {
   id: string,
@@ -53588,6 +53729,8 @@ external contextComponentTokensCHATINPUTV2MOBILEConfigFromFull: chatInputV2Mobil
 external contextComponentTokensUPLOADV2SmConfigFromFull: uploadV2TokensType => contextComponentTokensUPLOADV2SmConfig =
   "%identity"
 external contextComponentTokensMODALV2SmConfigFromFull: ModalV2Types.modalV2TokensType => contextComponentTokensMODALV2SmConfig =
+  "%identity"
+external contextComponentTokensDRAWERV2SmConfigFromFull: drawerV2TokensType => contextComponentTokensDRAWERV2SmConfig =
   "%identity"
 external contextComponentTokensSLIDERSmSmConfigFromFull: SliderTypes.sliderTokenSizeBlock => contextComponentTokensSLIDERSmSmConfig =
   "%identity"

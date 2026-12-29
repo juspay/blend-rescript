@@ -7,6 +7,8 @@ type props = {
   required: bool,
   valueLabelMap: Dict.t<string>,
   @as("open") open_: bool,
+  menuId?: string,
+  popupRole?: MultiSelectV2Types.multiSelectV2PopupRole,
   slot?: React.element,
   variant: SelectV2Types.selectV2Variant2,
   isSmallScreenWithLargeSize: bool,

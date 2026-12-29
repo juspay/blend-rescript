@@ -21,6 +21,7 @@ type props = {
   isDisabled?: bool,
   isApplyDisabled?: bool,
   applyDisabledMessage?: string,
+  applyInlineError?: string,
   disableFutureDates?: bool,
   disablePastDates?: bool,
   maxYearOffset?: float,
